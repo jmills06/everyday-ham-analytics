@@ -1,27 +1,27 @@
 {
- "fetched_at": "2026-11-28T12:44:00Z",
- "generated_at": "2026-11-28T12:44:00Z",
+ "fetched_at": "2026-11-29T12:43:08Z",
+ "generated_at": "2026-11-29T12:43:08Z",
  "basis": "First-week views vs the median of the previous 10 uploads of the same format",
  "formats": {
   "video": {
    "topics": [
     {
      "topic": "New Radio Announcements",
-     "n": 11,
-     "median_ratio": 3.23,
-     "share_above": 0.82
+     "n": 12,
+     "median_ratio": 3.42,
+     "share_above": 0.83
+    },
+    {
+     "topic": "HF Radios",
+     "n": 10,
+     "median_ratio": 3.08,
+     "share_above": 0.8
     },
     {
      "topic": "VHF/UHF and Handhelds",
      "n": 10,
      "median_ratio": 2.38,
      "share_above": 0.8
-    },
-    {
-     "topic": "HF Radios",
-     "n": 8,
-     "median_ratio": 1.93,
-     "share_above": 0.75
     },
     {
      "topic": "Hamfests and Hamvention",
@@ -63,8 +63,8 @@
    "titles": [
     {
      "feature": "brand=yes",
-     "n": 32,
-     "median_ratio": 2.27
+     "n": 34,
+     "median_ratio": 2.36
     },
     {
      "feature": "hamvention=yes",
@@ -73,28 +73,28 @@
     },
     {
      "feature": "number_or_price=yes",
-     "n": 46,
-     "median_ratio": 1.25
+     "n": 48,
+     "median_ratio": 1.31
     },
     {
      "feature": "question=no",
-     "n": 45,
-     "median_ratio": 1.13
-    },
-    {
-     "feature": "all_caps_word=no",
      "n": 47,
-     "median_ratio": 1.05
-    },
-    {
-     "feature": "hamvention=no",
-     "n": 55,
-     "median_ratio": 0.88
+     "median_ratio": 1.23
     },
     {
      "feature": "all_caps_word=yes",
-     "n": 15,
-     "median_ratio": 0.86
+     "n": 16,
+     "median_ratio": 1.1
+    },
+    {
+     "feature": "all_caps_word=no",
+     "n": 48,
+     "median_ratio": 1.09
+    },
+    {
+     "feature": "hamvention=no",
+     "n": 57,
+     "median_ratio": 1.03
     },
     {
      "feature": "question=yes",
@@ -114,16 +114,22 @@
    ],
    "best_recent": [
     {
-     "title": "Xiegu G7250 just brought some HEAT - New 100w (AFFORDABLE?) Remote HF Rig Incoming",
-     "published": "2026-07-21",
-     "first_week": 4726,
-     "ratio": 11.84
+     "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
+     "published": "2026-11-20",
+     "first_week": 7886,
+     "ratio": 9.74
     },
     {
      "title": "Icom IC-7110 FCC Approved: What the Filing Actually Reveals",
      "published": "2026-11-08",
      "first_week": 6572,
      "ratio": 7.76
+    },
+    {
+     "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
+     "published": "2026-11-20",
+     "first_week": 4131,
+     "ratio": 5.06
     },
     {
      "title": "Xiegu G7250 Unboxing: Gimmick or Game Changer? 100w, Remote Head?",
@@ -136,12 +142,6 @@
      "published": "2026-11-06",
      "first_week": 2062,
      "ratio": 4.26
-    },
-    {
-     "title": "Icom IC-7110 Revealed: Our Live Reaction to the X-026 Unveiling",
-     "published": "2026-08-29",
-     "first_week": 1506,
-     "ratio": 3.79
     }
    ],
    "weakest_recent": [
@@ -164,7 +164,7 @@
      "ratio": 0.21
     }
    ],
-   "uploads": 62
+   "uploads": 64
   },
   "episode": {
    "topics": [
