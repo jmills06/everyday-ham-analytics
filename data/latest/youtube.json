@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-29T17:00:32Z",
+  "fetched_at": "2026-11-30T05:00:26Z",
   "channel": {
-    "views": 373540,
+    "views": 374741,
     "subscribers": 2740,
     "videos": 186
   },
@@ -13,9 +13,9 @@
       "duration": "PT29M17S",
       "duration_seconds": 1757,
       "is_short": false,
-      "views": 1785,
-      "likes": 50,
-      "comments": 2
+      "views": 1961,
+      "likes": 54,
+      "comments": 4
     },
     {
       "id": "ZDMf0apdTXw",
@@ -24,8 +24,8 @@
       "duration": "PT16M46S",
       "duration_seconds": 1006,
       "is_short": false,
-      "views": 17372,
-      "likes": 209,
+      "views": 17450,
+      "likes": 210,
       "comments": 24
     },
     {
@@ -35,8 +35,8 @@
       "duration": "PT3M38S",
       "duration_seconds": 218,
       "is_short": false,
-      "views": 7602,
-      "likes": 188,
+      "views": 7672,
+      "likes": 192,
       "comments": 60
     },
     {
@@ -46,7 +46,7 @@
       "duration": "PT20M42S",
       "duration_seconds": 1242,
       "is_short": false,
-      "views": 593,
+      "views": 598,
       "likes": 22,
       "comments": 3
     },
@@ -57,7 +57,7 @@
       "duration": "PT13M29S",
       "duration_seconds": 809,
       "is_short": false,
-      "views": 3770,
+      "views": 3792,
       "likes": 63,
       "comments": 9
     },
@@ -68,7 +68,7 @@
       "duration": "PT4M",
       "duration_seconds": 240,
       "is_short": false,
-      "views": 14687,
+      "views": 14716,
       "likes": 168,
       "comments": 50
     },
@@ -79,7 +79,7 @@
       "duration": "PT39S",
       "duration_seconds": 39,
       "is_short": true,
-      "views": 1447,
+      "views": 1448,
       "likes": 13,
       "comments": 0
     },
@@ -101,8 +101,8 @@
       "duration": "PT32M9S",
       "duration_seconds": 1929,
       "is_short": false,
-      "views": 4806,
-      "likes": 92,
+      "views": 4836,
+      "likes": 93,
       "comments": 19
     },
     {
@@ -112,7 +112,7 @@
       "duration": "PT57M38S",
       "duration_seconds": 3458,
       "is_short": false,
-      "views": 525,
+      "views": 532,
       "likes": 17,
       "comments": 1
     },
@@ -123,7 +123,7 @@
       "duration": "PT18M24S",
       "duration_seconds": 1104,
       "is_short": false,
-      "views": 4995,
+      "views": 5004,
       "likes": 101,
       "comments": 31
     },
@@ -134,7 +134,7 @@
       "duration": "PT3M28S",
       "duration_seconds": 208,
       "is_short": false,
-      "views": 1469,
+      "views": 1494,
       "likes": 24,
       "comments": 4
     },
@@ -145,7 +145,7 @@
       "duration": "PT11M31S",
       "duration_seconds": 691,
       "is_short": false,
-      "views": 663,
+      "views": 664,
       "likes": 18,
       "comments": 3
     },
@@ -200,7 +200,7 @@
       "duration": "PT20M51S",
       "duration_seconds": 1251,
       "is_short": false,
-      "views": 2711,
+      "views": 2714,
       "likes": 58,
       "comments": 15
     },
@@ -211,7 +211,7 @@
       "duration": "PT24S",
       "duration_seconds": 24,
       "is_short": true,
-      "views": 1629,
+      "views": 1631,
       "likes": 12,
       "comments": 0
     },
@@ -222,8 +222,8 @@
       "duration": "PT17M38S",
       "duration_seconds": 1058,
       "is_short": false,
-      "views": 4047,
-      "likes": 64,
+      "views": 4050,
+      "likes": 65,
       "comments": 9
     },
     {
@@ -233,7 +233,7 @@
       "duration": "PT19M13S",
       "duration_seconds": 1153,
       "is_short": false,
-      "views": 1971,
+      "views": 1974,
       "likes": 31,
       "comments": 11
     },
@@ -255,7 +255,7 @@
       "duration": "PT1M3S",
       "duration_seconds": 63,
       "is_short": true,
-      "views": 303,
+      "views": 305,
       "likes": 5,
       "comments": 0
     },
@@ -266,7 +266,7 @@
       "duration": "PT1H15M37S",
       "duration_seconds": 4537,
       "is_short": false,
-      "views": 680,
+      "views": 685,
       "likes": 27,
       "comments": 6
     },
@@ -277,7 +277,7 @@
       "duration": "PT1M59S",
       "duration_seconds": 119,
       "is_short": true,
-      "views": 702,
+      "views": 704,
       "likes": 6,
       "comments": 0
     },
@@ -288,7 +288,7 @@
       "duration": "PT56S",
       "duration_seconds": 56,
       "is_short": true,
-      "views": 505,
+      "views": 506,
       "likes": 11,
       "comments": 0
     },
@@ -299,7 +299,7 @@
       "duration": "PT29M23S",
       "duration_seconds": 1763,
       "is_short": false,
-      "views": 4537,
+      "views": 4538,
       "likes": 45,
       "comments": 16
     },
@@ -310,7 +310,7 @@
       "duration": "PT11M42S",
       "duration_seconds": 702,
       "is_short": false,
-      "views": 1386,
+      "views": 1389,
       "likes": 44,
       "comments": 11
     },
@@ -321,7 +321,7 @@
       "duration": "PT32S",
       "duration_seconds": 32,
       "is_short": true,
-      "views": 1345,
+      "views": 1347,
       "likes": 17,
       "comments": 0
     },
@@ -332,7 +332,7 @@
       "duration": "PT26M37S",
       "duration_seconds": 1597,
       "is_short": false,
-      "views": 968,
+      "views": 969,
       "likes": 40,
       "comments": 13
     },
@@ -343,7 +343,7 @@
       "duration": "PT5M6S",
       "duration_seconds": 306,
       "is_short": false,
-      "views": 201,
+      "views": 203,
       "likes": 12,
       "comments": 2
     },
@@ -354,7 +354,7 @@
       "duration": "PT7M58S",
       "duration_seconds": 478,
       "is_short": false,
-      "views": 392,
+      "views": 393,
       "likes": 12,
       "comments": 6
     },
@@ -409,7 +409,7 @@
       "duration": "PT39M29S",
       "duration_seconds": 2369,
       "is_short": false,
-      "views": 2420,
+      "views": 2422,
       "likes": 113,
       "comments": 18
     },
@@ -431,7 +431,7 @@
       "duration": "PT14M14S",
       "duration_seconds": 854,
       "is_short": false,
-      "views": 5547,
+      "views": 5551,
       "likes": 171,
       "comments": 50
     },
@@ -442,7 +442,7 @@
       "duration": "PT10M2S",
       "duration_seconds": 602,
       "is_short": false,
-      "views": 708,
+      "views": 709,
       "likes": 29,
       "comments": 8
     },
@@ -453,7 +453,7 @@
       "duration": "PT10M40S",
       "duration_seconds": 640,
       "is_short": false,
-      "views": 857,
+      "views": 859,
       "likes": 32,
       "comments": 7
     },
@@ -464,7 +464,7 @@
       "duration": "PT1M38S",
       "duration_seconds": 98,
       "is_short": true,
-      "views": 176,
+      "views": 177,
       "likes": 6,
       "comments": 0
     },
@@ -508,7 +508,7 @@
       "duration": "PT15M54S",
       "duration_seconds": 954,
       "is_short": false,
-      "views": 1040,
+      "views": 1042,
       "likes": 61,
       "comments": 11
     },
@@ -541,7 +541,7 @@
       "duration": "PT57M30S",
       "duration_seconds": 3450,
       "is_short": false,
-      "views": 461,
+      "views": 462,
       "likes": 32,
       "comments": 17
     },
@@ -552,7 +552,7 @@
       "duration": "PT8M11S",
       "duration_seconds": 491,
       "is_short": false,
-      "views": 2152,
+      "views": 2169,
       "likes": 61,
       "comments": 10
     },
@@ -563,7 +563,7 @@
       "duration": "PT14M57S",
       "duration_seconds": 897,
       "is_short": false,
-      "views": 1048,
+      "views": 1051,
       "likes": 56,
       "comments": 14
     },
@@ -585,7 +585,7 @@
       "duration": "PT30M27S",
       "duration_seconds": 1827,
       "is_short": false,
-      "views": 670,
+      "views": 671,
       "likes": 42,
       "comments": 10
     },
@@ -596,7 +596,7 @@
       "duration": "PT4M36S",
       "duration_seconds": 276,
       "is_short": false,
-      "views": 3642,
+      "views": 3645,
       "likes": 92,
       "comments": 21
     },
@@ -607,7 +607,7 @@
       "duration": "PT1M51S",
       "duration_seconds": 111,
       "is_short": true,
-      "views": 714,
+      "views": 715,
       "likes": 25,
       "comments": 7
     },
@@ -640,7 +640,7 @@
       "duration": "PT5M46S",
       "duration_seconds": 346,
       "is_short": false,
-      "views": 12375,
+      "views": 12378,
       "likes": 199,
       "comments": 59
     },
@@ -651,7 +651,7 @@
       "duration": "PT7M43S",
       "duration_seconds": 463,
       "is_short": false,
-      "views": 12020,
+      "views": 12022,
       "likes": 260,
       "comments": 56
     },
@@ -662,8 +662,8 @@
       "duration": "PT6M24S",
       "duration_seconds": 384,
       "is_short": false,
-      "views": 5514,
-      "likes": 144,
+      "views": 5517,
+      "likes": 145,
       "comments": 28
     },
     {
@@ -673,7 +673,7 @@
       "duration": "PT2M47S",
       "duration_seconds": 167,
       "is_short": true,
-      "views": 1374,
+      "views": 1380,
       "likes": 33,
       "comments": 5
     },
@@ -695,7 +695,7 @@
       "duration": "PT1M10S",
       "duration_seconds": 70,
       "is_short": true,
-      "views": 1580,
+      "views": 1581,
       "likes": 20,
       "comments": 5
     },
@@ -761,7 +761,7 @@
       "duration": "PT27M18S",
       "duration_seconds": 1638,
       "is_short": false,
-      "views": 2568,
+      "views": 2570,
       "likes": 83,
       "comments": 37
     },
@@ -772,7 +772,7 @@
       "duration": "PT41M12S",
       "duration_seconds": 2472,
       "is_short": false,
-      "views": 618,
+      "views": 619,
       "likes": 40,
       "comments": 6
     },
@@ -783,7 +783,7 @@
       "duration": "PT15M4S",
       "duration_seconds": 904,
       "is_short": false,
-      "views": 1309,
+      "views": 1312,
       "likes": 26,
       "comments": 7
     },
@@ -860,7 +860,7 @@
       "duration": "PT11M2S",
       "duration_seconds": 662,
       "is_short": false,
-      "views": 5810,
+      "views": 5812,
       "likes": 188,
       "comments": 25
     },
@@ -904,7 +904,7 @@
       "duration": "PT3M12S",
       "duration_seconds": 192,
       "is_short": false,
-      "views": 3087,
+      "views": 3091,
       "likes": 57,
       "comments": 8
     },
@@ -915,7 +915,7 @@
       "duration": "PT7M22S",
       "duration_seconds": 442,
       "is_short": false,
-      "views": 3582,
+      "views": 3587,
       "likes": 110,
       "comments": 18
     },
@@ -926,7 +926,7 @@
       "duration": "PT1M24S",
       "duration_seconds": 84,
       "is_short": true,
-      "views": 644,
+      "views": 649,
       "likes": 15,
       "comments": 2
     },
@@ -970,7 +970,7 @@
       "duration": "PT50M21S",
       "duration_seconds": 3021,
       "is_short": false,
-      "views": 644,
+      "views": 645,
       "likes": 37,
       "comments": 14
     },
@@ -1047,7 +1047,7 @@
       "duration": "PT59M29S",
       "duration_seconds": 3569,
       "is_short": false,
-      "views": 312,
+      "views": 313,
       "likes": 7,
       "comments": 3
     },
@@ -1058,7 +1058,7 @@
       "duration": "PT59M3S",
       "duration_seconds": 3543,
       "is_short": false,
-      "views": 9043,
+      "views": 9080,
       "likes": 267,
       "comments": 37
     },
@@ -1080,7 +1080,7 @@
       "duration": "PT1M1S",
       "duration_seconds": 61,
       "is_short": true,
-      "views": 3298,
+      "views": 3314,
       "likes": 76,
       "comments": 8
     },
@@ -1102,7 +1102,7 @@
       "duration": "PT56S",
       "duration_seconds": 56,
       "is_short": true,
-      "views": 1100,
+      "views": 1102,
       "likes": 31,
       "comments": 4
     },
@@ -1124,7 +1124,7 @@
       "duration": "PT9M55S",
       "duration_seconds": 595,
       "is_short": false,
-      "views": 727,
+      "views": 728,
       "likes": 30,
       "comments": 1
     },
@@ -1366,7 +1366,7 @@
       "duration": "PT35M58S",
       "duration_seconds": 2158,
       "is_short": false,
-      "views": 1248,
+      "views": 1253,
       "likes": 36,
       "comments": 13
     },
@@ -1476,7 +1476,7 @@
       "duration": "PT12M36S",
       "duration_seconds": 756,
       "is_short": false,
-      "views": 7891,
+      "views": 7905,
       "likes": 252,
       "comments": 31
     },
@@ -1498,7 +1498,7 @@
       "duration": "PT20S",
       "duration_seconds": 20,
       "is_short": true,
-      "views": 16576,
+      "views": 16597,
       "likes": 176,
       "comments": 16
     },
@@ -1509,7 +1509,7 @@
       "duration": "PT13M15S",
       "duration_seconds": 795,
       "is_short": false,
-      "views": 1204,
+      "views": 1205,
       "likes": 42,
       "comments": 27
     },
@@ -1531,7 +1531,7 @@
       "duration": "PT30M37S",
       "duration_seconds": 1837,
       "is_short": false,
-      "views": 1853,
+      "views": 1857,
       "likes": 102,
       "comments": 23
     },
@@ -1564,7 +1564,7 @@
       "duration": "PT2M9S",
       "duration_seconds": 129,
       "is_short": true,
-      "views": 380,
+      "views": 381,
       "likes": 8,
       "comments": 1
     },
@@ -1619,7 +1619,7 @@
       "duration": "PT27M15S",
       "duration_seconds": 1635,
       "is_short": false,
-      "views": 3223,
+      "views": 3226,
       "likes": 82,
       "comments": 69
     },
@@ -1630,7 +1630,7 @@
       "duration": "PT26S",
       "duration_seconds": 26,
       "is_short": true,
-      "views": 3765,
+      "views": 3774,
       "likes": 38,
       "comments": 5
     },
@@ -1707,7 +1707,7 @@
       "duration": "PT47S",
       "duration_seconds": 47,
       "is_short": true,
-      "views": 24359,
+      "views": 24388,
       "likes": 523,
       "comments": 37
     },
@@ -1718,7 +1718,7 @@
       "duration": "PT57S",
       "duration_seconds": 57,
       "is_short": true,
-      "views": 2356,
+      "views": 2361,
       "likes": 20,
       "comments": 2
     },
@@ -1828,7 +1828,7 @@
       "duration": "PT15M10S",
       "duration_seconds": 910,
       "is_short": false,
-      "views": 4002,
+      "views": 4004,
       "likes": 128,
       "comments": 38
     },
@@ -1894,7 +1894,7 @@
       "duration": "PT30M23S",
       "duration_seconds": 1823,
       "is_short": false,
-      "views": 3026,
+      "views": 3028,
       "likes": 82,
       "comments": 30
     },
@@ -1905,8 +1905,8 @@
       "duration": "PT1H14M15S",
       "duration_seconds": 4455,
       "is_short": false,
-      "views": 12272,
-      "likes": 283,
+      "views": 12293,
+      "likes": 284,
       "comments": 138
     },
     {
@@ -1916,7 +1916,7 @@
       "duration": "PT1M",
       "duration_seconds": 60,
       "is_short": true,
-      "views": 2382,
+      "views": 2385,
       "likes": 25,
       "comments": 5
     },
@@ -1927,7 +1927,7 @@
       "duration": "PT2M4S",
       "duration_seconds": 124,
       "is_short": true,
-      "views": 2738,
+      "views": 2742,
       "likes": 76,
       "comments": 5
     },
@@ -1938,7 +1938,7 @@
       "duration": "PT21M7S",
       "duration_seconds": 1267,
       "is_short": false,
-      "views": 7593,
+      "views": 7595,
       "likes": 275,
       "comments": 42
     },
@@ -1949,7 +1949,7 @@
       "duration": "PT33S",
       "duration_seconds": 33,
       "is_short": true,
-      "views": 3200,
+      "views": 3202,
       "likes": 27,
       "comments": 1
     },
@@ -2048,7 +2048,7 @@
       "duration": "PT53M31S",
       "duration_seconds": 3211,
       "is_short": false,
-      "views": 455,
+      "views": 456,
       "likes": 23,
       "comments": 8
     }
