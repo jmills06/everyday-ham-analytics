@@ -1,91 +1,132 @@
 {
- "fetched_at": "2026-11-29T12:43:08Z",
- "brief_date": "2026-11-23",
+ "fetched_at": "2026-11-30T10:32:33Z",
+ "brief_date": "2026-11-30",
  "ideas": [
   {
    "rank": 1,
-   "title": "Gifts for the Ham in Your Life: Picks From Icom, Xiegu, Heil and Stocking Stuffers Under $40",
+   "title": "Icom ID-5200 vs Kenwood TM-D750A: Picking a Digital Mobile for Your Car in 2027",
    "format": "youtube",
    "topics": [
-    "Budget Radios",
     "VHF/UHF and Handhelds",
-    "HF Radios"
+    "New Radio Announcements",
+    "APRS",
+    "Digital Modes"
    ],
-   "why_now": "Thanksgiving week is when families start asking what to buy their ham. A competitor just ran a holiday shopping show, and budget radio talk is rising in the community.",
-   "angle": "Fits the OPEN 2026-11-26 YouTube slot. This is not another deals list (we already did Black Friday deals). It is written for the non-ham spouse or kid doing the buying: picks by type of operator (shack, portable, brand new tech), from a $40-class antenna up to the $999 ID-5200 we own, plus a short 'what not to buy' section on CB and GMRS radios that look like ham gear. The earlier gift pitch was gear we tested; the new angle is the buyer's guide for non-hams."
+   "why_now": "Both mobiles are now in hams' hands. Mobile buying guides and digital-mode mobile videos are breaking out right now, and holiday money is about to be spent.",
+   "angle": "YouTube slot 2026-12-10. This is a head-to-head, not another first look. Both radios go in the same vehicle with the same antenna, and we compare D-STAR, APRS, menus, Bluetooth and the screen at a glance while driving. It ends with a clear 'buy this one if' verdict for each. The new angle: the ID-5200 was only covered after a month of use, and the TM-D750A was only a powered-on show-floor look."
   },
   {
    "rank": 2,
-   "title": "Icom IC-7110 vs IC-7300MK2: Picking the Right Icom HF Rig for 2027",
+   "title": "2026 in Radios: Xiegu G7250, Icom IC-7110, ID-5200, FTX-1 and What 2027 Might Bring",
+   "format": "podcast",
+   "topics": [
+    "New Radio Announcements",
+    "HF Radios",
+    "Ham Radio News and FCC"
+   ],
+   "why_now": "The year is wrapping up, and 2026 was packed with new rigs. A fresh Icom amateur transceiver filing and new Retevis and Wouxun filings give us something real to talk about for next year.",
+   "angle": "Podcast slot: record 2026-12-01, release 2026-12-03. The hosts rank the year's radios they actually touched (G7250, IC-7110, ID-5200, TM-D750A, FTX-1, IC-7300MK2), say what surprised them, and name what they got wrong. The last segment reads the recent FCC filings, with the reminder that a filing is not a product yet. It also includes a short news note on the campaign to recognize CW as UNESCO intangible heritage."
+  },
+  {
+   "rank": 3,
+   "title": "5 Watts vs 100 Watts on Winter Bands: QRP Labs QMX and Yaesu FT-891 on the Same Antenna",
    "format": "youtube",
    "topics": [
     "HF Radios",
-    "New Radio Announcements"
+    "CW/Morse",
+    "Digital Modes",
+    "Homebrew and Kits"
    ],
-   "why_now": "Both radios are the two most talked about Icom HF rigs this year, the IC-7110 price is now public, and HF radio discussion is up in the last 30 days. Holiday and year-end buyers are choosing between them right now.",
-   "angle": "Fits the OPEN 2026-12-17 YouTube slot. New angle on a rig we have covered: not the filing or the price reveal, but a side-by-side buying decision for the everyday ham (who each radio is for, what the MK2 upgrade gets you, what the IC-7110 filing and price tell us). Be clear about what we have had hands on versus what is on paper."
+   "why_now": "Hams are saying the bands above 40m feel dead this month. People are asking whether low power is worth it, and HF and CW chatter is rising.",
+   "angle": "YouTube slot 2026-12-17. On the same evening we use the same Michigan antenna and swap between a QMX at 5 watts and an FT-891 at 100 watts. We run FT8 and CW on 40m and higher, then count contacts and look at reports on a reverse beacon or PSK map. The honest result tells viewers when the extra watts matter on a cold, quiet band."
   },
   {
    "rank": 4,
-   "title": "Learning CW, Part Two: First CW Parks, Voyager 1 and a Winter Practice Plan",
-   "format": "podcast",
+   "title": "P25 on a Baofeng DM-32UV: The Firmware Hack Hams Are Talking About #shorts",
+   "format": "short",
    "topics": [
-    "CW/Morse",
-    "POTA/SOTA and Parks"
+    "VHF/UHF and Handhelds",
+    "Digital Modes",
+    "Budget Radios"
    ],
-   "why_now": "Morse code talk is surging in the community, the worldwide Morse event for Voyager 1 made the news, and winter is when people commit to finally learning code.",
-   "angle": "Fits the OPEN 2026-12-03 podcast slot (record 2026-12-01). A follow-up to our strong learning CW episode: what happens after you learn the code (first CW-only park activation, slowing down for new ops, bugs vs paddles), the Voyager 1 Morse moment, and a simple winter practice plan. The earlier pitch was an app test of trainers; this is an operating and motivation conversation."
+   "why_now": "Talk is spreading about third-party firmware that adds P25 and other modes to a handheld that sells for 50 or 60 bucks. Firmware-unlock Shorts on budget radios are pulling huge numbers elsewhere.",
+   "angle": "A Short that runs in the 2026-12-10 YouTube week, next to the mobile shootout. In 60 seconds: what the firmware claims, what P25 is, that it should be used where it is legal (on ham frequencies), and a 'we will test it if you want' call to action. It can lead into a full video later if comments ask for it."
   },
   {
    "rank": 5,
-   "title": "Wouxun Files Two New Radios With the FCC, One for GMRS #shorts",
+   "title": "Meshtastic or a Baofeng on the Local Repeater: Two Ways to Start Talking by Radio",
+   "format": "youtube",
+   "topics": [
+    "Meshtastic and Mesh Networks",
+    "Nets and Repeaters",
+    "Getting Licensed and New Hams"
+   ],
+   "why_now": "Curious newcomers are asking where to start with radio, off the internet. Some will open a mesh node or a handheld on Christmas morning.",
+   "angle": "YouTube slot 2026-12-24. This one is aimed at the person who is not a ham yet. Side by side: a Meshtastic node (no license, text messages) and a dual-band handheld on a Michigan repeater net (Technician license, voice and a community). It covers what each costs you in time, what you can actually do the first week, and how one leads to the other. The new angle compared with the already-pitched repeater first-week idea: this starts before the license and puts mesh in the comparison."
+  },
+  {
+   "rank": 6,
+   "title": "12,000 mAh Is Not What Your Radio Gets: Power Bank Labels in Watt-Hours #shorts",
    "format": "short",
    "topics": [
-    "New Radio Announcements",
-    "VHF/UHF and Handhelds",
-    "Ham Radio News and FCC"
+    "Portable Power and Batteries"
    ],
-   "why_now": "Two fresh Wouxun filings appeared at the FCC, one labeled GMRS, alongside a new Retevis filing. Handheld news and GMRS questions are doing very well as Shorts right now.",
-   "angle": "A quick Short, released outside the long-form slots any day this week. Show the filings, explain that a filing is not a product yet, and what to watch for. Different from earlier pitches, which were about Icom's UHF digital filings."
+   "why_now": "Power banks are a top holiday gift and stocking stuffer, and basic power explainers are breaking out on other channels.",
+   "angle": "A Short in the 2026-12-17 YouTube week, which pairs with the 5W vs 100W video. One example on screen: 12,000 mAh at 3.7 V is 44.4 Wh. At an ideal 5 V output, that is only 8,880 mAh, and real output is lower. End with 'check the Wh number before you buy for portable ops'. Credit the listener who suggested it."
   },
   {
    "rank": 7,
-   "title": "VKVSkimmer on an RTL-SDR: A Free CW and RTTY Skimmer for Your Shack",
+   "title": "NEXT.POTA.APP Walkthrough With Mike W8MSC: The New POTA Site, Feature by Feature",
    "format": "youtube",
    "topics": [
-    "SDR and Scanning",
-    "CW/Morse",
+    "POTA/SOTA and Parks",
     "Logging and Software"
    ],
-   "why_now": "SDR is the fastest rising topic in the community and CW is right behind it. A brand new free skimmer that works with a cheap RTL-SDR, SDRplay or an IC-7610 ties both together.",
-   "angle": "Fits the OPEN 2026-12-31 YouTube slot. Set it up on a cheap RTL-SDR and on an Icom rig, show it decoding a whole CW band at once, and how it helps a new CW op find activity. Timely exception: SDR has too few of our own uploads to judge, so we lean on the software angle (Logging and Software is 1.44x for us) and the Icom name in the title. Earlier SDR pitches were browser decoders and MultiPSK; this is a skimmer, which is new."
+   "why_now": "The new POTA site keeps adding features driven by user feedback. After a year of debate about where POTA is headed, showing that the organization is listening is timely.",
+   "angle": "YouTube slot 2027-01-14 (record with Mike in early January). An exception to the data: POTA videos underperform on this channel, so we frame it as a software walkthrough, not a park story. Cover spotting, stats, the activator and hunter views, and what changed because users asked for it. Keep it tight, with feature names in chapter markers. It also sets up winter activations before Winter Field Day on Jan 23 to 24."
+  },
+  {
+   "rank": 8,
+   "title": "Icom Filed Four UHF Digital Transceivers in 10 Days: What a Filing Does and Does Not Tell Us #shorts",
+   "format": "short",
+   "topics": [
+    "New Radio Announcements",
+    "Ham Radio News and FCC"
+   ],
+   "why_now": "Four Icom UHF digital transceiver filings landed between Oct 20 and Oct 30, and new radio speculation is this channel's strongest lane.",
+   "angle": "A Short in the 2026-12-24 or 2026-12-31 YouTube week. Show the four filing pages and point out that the label says UHF digital transceiver, not amateur. Explain why that matters and that a filing is not a product yet. Invite viewers to guess. This keeps the channel's FCC-watch habit going without repeating the already-pitched amateur transceiver filing."
   }
  ],
  "rising": [
   {
    "topic": "SDR and Scanning",
-   "lift": 1.55,
-   "recent_posts": 93
+   "lift": 1.54,
+   "recent_posts": 92
   },
   {
    "topic": "CW/Morse",
    "lift": 1.42,
-   "recent_posts": 56
+   "recent_posts": 55
   },
   {
    "topic": "HF Radios",
-   "lift": 1.36,
-   "recent_posts": 181
+   "lift": 1.4,
+   "recent_posts": 183
   },
   {
    "topic": "Digital Modes",
-   "lift": 1.28,
+   "lift": 1.32,
    "recent_posts": 84
   },
   {
+   "topic": "Station Setup and Coax",
+   "lift": 1.29,
+   "recent_posts": 33
+  },
+  {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.21,
-   "recent_posts": 75
+   "lift": 1.29,
+   "recent_posts": 76
   }
  ],
  "team": [
