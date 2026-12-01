@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T12:44:54Z",
+ "fetched_at": "2026-12-01T12:43:53Z",
  "brief_date": "2026-11-30",
  "ideas": [
   {
@@ -100,33 +100,33 @@
  "rising": [
   {
    "topic": "SDR and Scanning",
-   "lift": 1.48,
+   "lift": 1.46,
    "recent_posts": 91
   },
   {
    "topic": "CW/Morse",
-   "lift": 1.39,
-   "recent_posts": 55
+   "lift": 1.44,
+   "recent_posts": 57
   },
   {
    "topic": "HF Radios",
-   "lift": 1.38,
-   "recent_posts": 183
+   "lift": 1.39,
+   "recent_posts": 186
   },
   {
    "topic": "Digital Modes",
-   "lift": 1.29,
-   "recent_posts": 84
-  },
-  {
-   "topic": "Station Setup and Coax",
-   "lift": 1.25,
-   "recent_posts": 33
+   "lift": 1.34,
+   "recent_posts": 86
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.25,
-   "recent_posts": 76
+   "lift": 1.27,
+   "recent_posts": 77
+  },
+  {
+   "topic": "Budget Radios",
+   "lift": 1.23,
+   "recent_posts": 17
   }
  ],
  "team": [
