@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T05:00:38Z",
+  "fetched_at": "2026-12-02T17:00:52Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -13,8 +13,8 @@
     "likes": 1076,
     "comments": 124,
     "shares": 153,
-    "subscribed_views": 7117,
-    "not_subscribed_views": 64634
+    "subscribed_views": 7113,
+    "not_subscribed_views": 64627
   },
   "daily": [
     {
@@ -385,19 +385,19 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 48156
+      "views": 48151
     },
     {
       "source": "YT_SEARCH",
-      "views": 13222
+      "views": 13216
     },
     {
       "source": "RELATED_VIDEO",
-      "views": 3926
+      "views": 3930
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 2003
+      "views": 1998
     },
     {
       "source": "SHORTS",
@@ -421,7 +421,7 @@
     },
     {
       "source": "PLAYLIST",
-      "views": 141
+      "views": 142
     },
     {
       "source": "END_SCREEN",
@@ -483,7 +483,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 324
+      "views": 323
     },
     {
       "term": "icom ic-7110",
@@ -565,7 +565,7 @@
     },
     {
       "term": "meshtastic",
-      "views": 1052
+      "views": 1050
     },
     {
       "term": "hamvention 2026",
@@ -585,7 +585,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 641
+      "views": 640
     },
     {
       "term": "amateur radio",
@@ -612,12 +612,12 @@
       "views": 394
     },
     {
-      "term": "icom x026",
+      "term": "atas 120a antenna",
       "views": 344
     },
     {
-      "term": "atas 120a antenna",
-      "views": 342
+      "term": "icom x026",
+      "views": 344
     },
     {
       "term": "hamcation 2026",
