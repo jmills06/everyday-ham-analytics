@@ -1,15 +1,23 @@
 {
-  "fetched_at": "2026-12-02T17:00:54Z",
-  "total_downloads": 29764,
-  "episode_count": 29,
+  "fetched_at": "2026-12-03T05:00:34Z",
+  "total_downloads": 29784,
+  "episode_count": 30,
   "episodes": [
+    {
+      "id": 20217346,
+      "title": "Ep. 24 – 2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
+      "episode_number": 24,
+      "published_at": "2026-12-03T08:00:00.000-05:00",
+      "duration_sec": 4116,
+      "plays": 1
+    },
     {
       "id": 20063496,
       "title": "Ep. 23 – eBay's FCC Rule, Buying Used Ham Gear and Icom ID-5200A After a Month",
       "episode_number": 23,
       "published_at": "2026-11-05T09:00:00.000-05:00",
       "duration_sec": 3482,
-      "plays": 1221
+      "plays": 1224
     },
     {
       "id": 19925344,
@@ -17,7 +25,7 @@
       "episode_number": 22,
       "published_at": "2026-10-08T08:00:00.000-04:00",
       "duration_sec": 4319,
-      "plays": 1333
+      "plays": 1334
     },
     {
       "id": 19742432,
@@ -33,7 +41,7 @@
       "episode_number": 20,
       "published_at": "2026-08-06T08:00:00.000-04:00",
       "duration_sec": 3740,
-      "plays": 1266
+      "plays": 1269
     },
     {
       "id": 19466291,
@@ -65,7 +73,7 @@
       "episode_number": 17,
       "published_at": "2026-05-07T10:00:00.000-04:00",
       "duration_sec": 3587,
-      "plays": 1131
+      "plays": 1132
     },
     {
       "id": 18980854,
@@ -73,7 +81,7 @@
       "episode_number": 16,
       "published_at": "2026-04-09T09:00:00.000-04:00",
       "duration_sec": 3285,
-      "plays": 1067
+      "plays": 1069
     },
     {
       "id": 18903785,
@@ -121,7 +129,7 @@
       "episode_number": 11,
       "published_at": "2025-11-06T14:00:00.000-05:00",
       "duration_sec": 2788,
-      "plays": 986
+      "plays": 987
     },
     {
       "id": 17980624,
@@ -145,7 +153,7 @@
       "episode_number": 9,
       "published_at": "2025-09-04T17:00:00.000-04:00",
       "duration_sec": 3170,
-      "plays": 1028
+      "plays": 1029
     },
     {
       "id": 17726132,
@@ -153,7 +161,7 @@
       "episode_number": null,
       "published_at": "2025-08-24T21:00:00.000-04:00",
       "duration_sec": 1661,
-      "plays": 754
+      "plays": 755
     },
     {
       "id": 17625014,
@@ -161,7 +169,7 @@
       "episode_number": 8,
       "published_at": "2025-08-07T17:00:00.000-04:00",
       "duration_sec": 3433,
-      "plays": 802
+      "plays": 803
     },
     {
       "id": 17571459,
@@ -169,7 +177,7 @@
       "episode_number": null,
       "published_at": "2025-07-28T12:00:00.000-04:00",
       "duration_sec": 5032,
-      "plays": 724
+      "plays": 725
     },
     {
       "id": 17441669,
@@ -177,7 +185,7 @@
       "episode_number": 7,
       "published_at": "2025-07-03T12:00:00.000-04:00",
       "duration_sec": 3954,
-      "plays": 867
+      "plays": 868
     },
     {
       "id": 17282578,
@@ -201,7 +209,7 @@
       "episode_number": 5,
       "published_at": "2025-05-08T09:00:00.000-04:00",
       "duration_sec": 3739,
-      "plays": 615
+      "plays": 616
     },
     {
       "id": 16912708,
@@ -209,7 +217,7 @@
       "episode_number": 4,
       "published_at": "2025-04-03T20:00:00.000-04:00",
       "duration_sec": 3787,
-      "plays": 750
+      "plays": 751
     },
     {
       "id": 16745714,
@@ -217,7 +225,7 @@
       "episode_number": 3,
       "published_at": "2025-03-06T14:00:00.000-05:00",
       "duration_sec": 3825,
-      "plays": 643
+      "plays": 644
     },
     {
       "id": 16574585,
