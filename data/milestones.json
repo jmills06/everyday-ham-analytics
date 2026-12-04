@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:00:47Z",
+  "updated_at": "2026-12-04T17:00:55Z",
   "display_hours": 36,
   "events": [
     {
@@ -19,6 +19,12 @@
       "value": 2500,
       "reached_at": "2026-11-07T05:00:43Z",
       "actual_value": 2500
+    },
+    {
+      "metric": "All-Time Downloads",
+      "value": 30000,
+      "reached_at": "2026-12-04T17:00:55Z",
+      "actual_value": 30223
     }
   ]
 }

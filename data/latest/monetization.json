@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T05:00:36Z",
+  "fetched_at": "2026-12-04T17:00:45Z",
   "window_days": 30,
   "totals": {
     "revenue": 221.4,
@@ -204,7 +204,7 @@
       "date": "2026-11-30",
       "revenue": 3.45,
       "cpm": 14.33,
-      "playback_cpm": 26.27,
+      "playback_cpm": 26.26,
       "monetized_plays": 216
     },
     {
