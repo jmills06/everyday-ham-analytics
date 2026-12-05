@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T05:00:43Z",
+  "fetched_at": "2026-12-05T17:00:33Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -13,8 +13,8 @@
     "likes": 1077,
     "comments": 124,
     "shares": 154,
-    "subscribed_views": 7184,
-    "not_subscribed_views": 65777
+    "subscribed_views": 7183,
+    "not_subscribed_views": 65771
   },
   "daily": [
     {
@@ -389,23 +389,23 @@
     },
     {
       "source": "YT_SEARCH",
-      "views": 13718
+      "views": 13719
     },
     {
       "source": "RELATED_VIDEO",
-      "views": 3984
+      "views": 3983
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 2040
+      "views": 2035
     },
     {
       "source": "SHORTS",
-      "views": 1293
+      "views": 1292
     },
     {
       "source": "EXT_URL",
-      "views": 1167
+      "views": 1166
     },
     {
       "source": "YT_CHANNEL",
@@ -601,7 +601,7 @@
     },
     {
       "term": "kenwood tm-d750a",
-      "views": 533
+      "views": 529
     },
     {
       "term": "ftdx101mp",
@@ -633,7 +633,7 @@
     },
     {
       "term": "dx commander",
-      "views": 331
+      "views": 332
     },
     {
       "term": "icom 5200",
