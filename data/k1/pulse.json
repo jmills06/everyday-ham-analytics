@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-07T10:32:21Z",
- "generated_at": "2026-12-07T10:30:52Z",
+ "fetched_at": "2026-12-07T12:43:00Z",
+ "generated_at": "2026-12-07T12:43:00Z",
  "base_2x": 0.204,
- "base_n": 1337,
+ "base_n": 1339,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
@@ -39,8 +39,8 @@
   {
    "topic": "Emergency Comms and ARES",
    "competitor_share": 0.041,
-   "competitor_2x": 0.25,
-   "competitor_n": 53,
+   "competitor_2x": 0.24,
+   "competitor_n": 54,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -86,11 +86,11 @@
   },
   {
    "topic": "VHF/UHF and Handhelds",
-   "competitor_share": 0.104,
+   "competitor_share": 0.103,
    "competitor_2x": 0.25,
    "competitor_n": 135,
    "own_share": 0.157,
-   "own_ratio": 2.38
+   "own_ratio": 2.35
   },
   {
    "topic": "New Radio Announcements",
@@ -184,7 +184,7 @@
    "topic": "Clubs",
    "competitor_share": 0.015,
    "competitor_2x": 0.06,
-   "competitor_n": 17,
+   "competitor_n": 18,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -224,23 +224,23 @@
  "competitor_rising": [
   {
    "topic": "Digital Modes",
-   "lift": 2.75
+   "lift": 2.71
   },
   {
    "topic": "Budget Radios",
-   "lift": 2.14
+   "lift": 2.1
   },
   {
    "topic": "Portable Power and Batteries",
-   "lift": 1.64
+   "lift": 1.62
   },
   {
    "topic": "POTA/SOTA and Parks",
-   "lift": 1.26
+   "lift": 1.25
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 3.87
+   "lift": 3.8
   }
  ]
 }

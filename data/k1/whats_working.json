@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-07T10:32:21Z",
- "generated_at": "2026-12-07T10:30:52Z",
+ "fetched_at": "2026-12-07T12:43:00Z",
+ "generated_at": "2026-12-07T12:42:59Z",
  "basis": "First-week views vs the median of the previous 10 uploads of the same format",
  "formats": {
   "video": {
@@ -19,9 +19,9 @@
     },
     {
      "topic": "VHF/UHF and Handhelds",
-     "n": 10,
-     "median_ratio": 2.38,
-     "share_above": 0.8
+     "n": 11,
+     "median_ratio": 2.35,
+     "share_above": 0.73
     },
     {
      "topic": "Hamfests and Hamvention",
@@ -63,8 +63,8 @@
    "titles": [
     {
      "feature": "brand=yes",
-     "n": 34,
-     "median_ratio": 2.36
+     "n": 35,
+     "median_ratio": 2.35
     },
     {
      "feature": "hamvention=yes",
@@ -73,18 +73,13 @@
     },
     {
      "feature": "number_or_price=yes",
-     "n": 48,
-     "median_ratio": 1.31
+     "n": 49,
+     "median_ratio": 1.28
     },
     {
      "feature": "question=no",
-     "n": 47,
-     "median_ratio": 1.23
-    },
-    {
-     "feature": "all_caps_word=yes",
-     "n": 16,
-     "median_ratio": 1.1
+     "n": 48,
+     "median_ratio": 1.18
     },
     {
      "feature": "all_caps_word=no",
@@ -93,8 +88,13 @@
     },
     {
      "feature": "hamvention=no",
-     "n": 57,
-     "median_ratio": 1.03
+     "n": 58,
+     "median_ratio": 0.96
+    },
+    {
+     "feature": "all_caps_word=yes",
+     "n": 17,
+     "median_ratio": 0.86
     },
     {
      "feature": "question=yes",
@@ -164,7 +164,7 @@
      "ratio": 0.21
     }
    ],
-   "uploads": 64
+   "uploads": 65
   },
   "episode": {
    "topics": [
