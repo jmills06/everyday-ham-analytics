@@ -1,122 +1,116 @@
 {
- "fetched_at": "2026-12-06T12:41:53Z",
- "brief_date": "2026-11-30",
+ "fetched_at": "2026-12-07T10:32:21Z",
+ "brief_date": "2026-12-07",
  "ideas": [
   {
    "rank": 1,
-   "title": "Icom ID-5200 vs Kenwood TM-D750A: Picking a Digital Mobile for Your Car in 2027",
+   "title": "Handhelds Worth Buying for 2027: Kenwood TH-D75, Radtel RT-950 Pro With Ferrite Firmware and Budget Picks",
    "format": "youtube",
    "topics": [
     "VHF/UHF and Handhelds",
-    "New Radio Announcements",
-    "APRS",
-    "Digital Modes"
+    "Budget Radios"
    ],
-   "why_now": "Both mobiles are now in hams' hands. Mobile buying guides and digital-mode mobile videos are breaking out right now, and holiday money is about to be spent.",
-   "angle": "YouTube slot 2026-12-10. This is a head-to-head, not another first look. Both radios go in the same vehicle with the same antenna, and we compare D-STAR, APRS, menus, Bluetooth and the screen at a glance while driving. It ends with a clear 'buy this one if' verdict for each. The new angle: the ID-5200 was only covered after a month of use, and the TM-D750A was only a powered-on show-floor look."
+   "why_now": "Handheld roundups are breaking out across ham YouTube right now, budget radio discussion is rising, and new third-party firmware for the Radtel RT-950 Pro is getting attention. Year-end is when people decide what HT to buy next.",
+   "angle": "Fits the OPEN 2026-12-17 YouTube slot. A practical buyer's guide, not a gift list: what each handheld does well on a Michigan repeater, APRS and digital, plus a plain look at what the Ferrite firmware adds to the RT-950 Pro. The TH-D75 appeared in our gift guide; the new angle is side-by-side on-air use and a budget tier."
   },
   {
    "rank": 2,
-   "title": "2026 in Radios: Xiegu G7250, Icom IC-7110, ID-5200, FTX-1 and What 2027 Might Bring",
+   "title": "RADE vs SSB On the Air: Our Live Test, the $45 FCC Fee and the End of IRCs",
    "format": "podcast",
    "topics": [
-    "New Radio Announcements",
-    "HF Radios",
-    "Ham Radio News and FCC"
+    "Digital Modes",
+    "Ham Radio News and FCC",
+    "QSL Cards"
    ],
-   "why_now": "The year is wrapping up, and 2026 was packed with new rigs. A fresh Icom amateur transceiver filing and new Retevis and Wouxun filings give us something real to talk about for next year.",
-   "angle": "Podcast slot: record 2026-12-01, release 2026-12-03. The hosts rank the year's radios they actually touched (G7250, IC-7110, ID-5200, TM-D750A, FTX-1, IC-7300MK2), say what surprised them, and name what they got wrong. The last segment reads the recent FCC filings, with the reminder that a filing is not a product yet. It also includes a short news note on the campaign to recognize CW as UNESCO intangible heritage."
+   "why_now": "FreeDV's RADE is the biggest HF voice story of the moment, the FCC just raised the license fee from $35 to $45, and International Reply Coupons end on December 31, 2026, which changes how paper QSL return postage works.",
+   "angle": "Record on the OPEN 2027-01-05 slot, release in the OPEN 2027-01-07 podcast slot. The earlier RADE pitch was an edited explainer; this is the hosts' original plan: a live on-air A/B of RADE and SSB audio during the recording, then a news segment on the fee change, the IRC shutdown (follow-up to our paper QSL episode) and Hy-Gain and Cushcraft production starting in Indiana."
   },
   {
    "rank": 3,
-   "title": "5 Watts vs 100 Watts on Winter Bands: QRP Labs QMX and Yaesu FT-891 on the Same Antenna",
-   "format": "youtube",
+   "title": "FCC License Fee Goes From $35 to $45: What New Hams and Renewals Need to Know #shorts",
+   "format": "short",
    "topics": [
-    "HF Radios",
-    "CW/Morse",
-    "Digital Modes",
-    "Homebrew and Kits"
+    "Ham Radio News and FCC",
+    "Getting Licensed and New Hams"
    ],
-   "why_now": "Hams are saying the bands above 40m feel dead this month. People are asking whether low power is worth it, and HF and CW chatter is rising.",
-   "angle": "YouTube slot 2026-12-17. On the same evening we use the same Michigan antenna and swap between a QMX at 5 watts and an FT-891 at 100 watts. We run FT8 and CW on 40m and higher, then count contacts and look at reports on a reverse beacon or PSK map. The honest result tells viewers when the extra watts matter on a cold, quiet band."
+   "why_now": "The FCC Order came out December 3 and people are discovering it this week. Anyone planning to test or renew soon wants the quick answer.",
+   "angle": "Release as a Short the week of the OPEN 2026-12-10 YouTube slot (does not use the long-form slot). Under a minute: old fee, new fee, who pays it, and a nudge that the January podcast will dig in."
   },
   {
    "rank": 4,
-   "title": "P25 on a Baofeng DM-32UV: The Firmware Hack Hams Are Talking About #shorts",
-   "format": "short",
+   "title": "Low Sun, Long Nights: Getting on 160 Meters With the Yaesu FTDX10 From Michigan",
+   "format": "youtube",
    "topics": [
-    "VHF/UHF and Handhelds",
-    "Digital Modes",
-    "Budget Radios"
+    "HF Radios",
+    "Antennas",
+    "DX and DXpeditions"
    ],
-   "why_now": "Talk is spreading about third-party firmware that adds P25 and other modes to a handheld that sells for 50 or 60 bucks. Firmware-unlock Shorts on budget radios are pulling huge numbers elsewhere.",
-   "angle": "A Short that runs in the 2026-12-10 YouTube week, next to the mobile shootout. In 60 seconds: what the firmware claims, what P25 is, that it should be used where it is legal (on ham frequencies), and a 'we will test it if you want' call to action. It can lead into a full video later if comments ask for it."
+   "why_now": "Solar activity is low, which pushes the action to the low bands, and winter nights are when 160 meters comes alive. HF radio discussion is up and another channel's 160m explainer is outperforming.",
+   "angle": "Fits the OPEN 2026-12-31 YouTube slot. Lead with the radio (our strongest topic), then the practical bits: what antenna fits a normal lot, receive noise, and when to listen, with a quick note on using VOACAP predictions. Also gives us our first DX-flavored video, a topic we have 0% coverage on."
   },
   {
    "rank": 5,
-   "title": "Meshtastic or a Baofeng on the Local Repeater: Two Ways to Start Talking by Radio",
+   "title": "MeshCore vs Meshtastic: Two Off-Grid Mesh Networks on the Same LoRa Radio",
    "format": "youtube",
    "topics": [
-    "Meshtastic and Mesh Networks",
-    "Nets and Repeaters",
-    "Getting Licensed and New Hams"
+    "Meshtastic and Mesh Networks"
    ],
-   "why_now": "Curious newcomers are asking where to start with radio, off the internet. Some will open a mesh node or a handheld on Christmas morning.",
-   "angle": "YouTube slot 2026-12-24. This one is aimed at the person who is not a ham yet. Side by side: a Meshtastic node (no license, text messages) and a dual-band handheld on a Michigan repeater net (Technician license, voice and a community). It covers what each costs you in time, what you can actually do the first week, and how one leads to the other. The new angle compared with the already-pitched repeater first-week idea: this starts before the license and puts mesh in the comparison."
+   "why_now": "MeshCore versus Meshtastic is becoming its own debate: it is on a European ham conference program and came up on another ham podcast this month. Mesh is one of the strongest breakout topics among competitors and we have barely touched it.",
+   "angle": "Fits the OPEN 2027-01-21 YouTube slot. Exception to our own-results rule (we have no track record here) justified by the 40% competitor breakout rate. Flash the same node with each firmware, compare setup, range around town and how a club could use it. Different from the earlier Meshtastic vs repeater pitch, which was about starting out; this is firmware vs firmware."
   },
   {
    "rank": 6,
-   "title": "12,000 mAh Is Not What Your Radio Gets: Power Bank Labels in Watt-Hours #shorts",
-   "format": "short",
+   "title": "Charging a Yaesu FT-891 Field Battery With Solar in a Michigan Winter",
+   "format": "youtube",
    "topics": [
-    "Portable Power and Batteries"
+    "Portable Power and Batteries",
+    "POTA/SOTA and Parks"
    ],
-   "why_now": "Power banks are a top holiday gift and stocking stuffer, and basic power explainers are breaking out on other channels.",
-   "angle": "A Short in the 2026-12-17 YouTube week, which pairs with the 5W vs 100W video. One example on screen: 12,000 mAh at 3.7 V is 44.4 Wh. At an ideal 5 V output, that is only 8,880 mAh, and real output is lower. End with 'check the Wh number before you buy for portable ops'. Credit the listener who suggested it."
+   "why_now": "A solar basics video is one of the biggest breakouts in ham YouTube this month, and portable power is a topic we have never covered while competitors and podcasts keep returning to it.",
+   "angle": "Fits the OPEN 2027-01-14 YouTube slot. Exception: POTA content underperforms for us (0.38x median), so frame it around the radio and the power system rather than the park. Real numbers from a gray Michigan day: panel output, charge controller, battery, and how long the FT-891 runs. Builds on the power-bank label Short already pitched but is a full hands-on solar test."
   },
   {
    "rank": 7,
-   "title": "NEXT.POTA.APP Walkthrough With Mike W8MSC: The New POTA Site, Feature by Feature",
-   "format": "youtube",
-   "topics": [
-    "POTA/SOTA and Parks",
-    "Logging and Software"
-   ],
-   "why_now": "The new POTA site keeps adding features driven by user feedback. After a year of debate about where POTA is headed, showing that the organization is listening is timely.",
-   "angle": "YouTube slot 2027-01-14 (record with Mike in early January). An exception to the data: POTA videos underperform on this channel, so we frame it as a software walkthrough, not a park story. Cover spotting, stats, the activator and hunter views, and what changed because users asked for it. Keep it tight, with feature names in chapter markers. It also sets up winter activations before Winter Field Day on Jan 23 to 24."
-  },
-  {
-   "rank": 8,
-   "title": "Icom Filed Four UHF Digital Transceivers in 10 Days: What a Filing Does and Does Not Tell Us #shorts",
+   "title": "Meteor Scatter QSO Party December 13 to 15: How to Join From Home #shorts",
    "format": "short",
    "topics": [
-    "New Radio Announcements",
-    "Ham Radio News and FCC"
+    "Digital Modes",
+    "Field Day and Contests"
    ],
-   "why_now": "Four Icom UHF digital transceiver filings landed between Oct 20 and Oct 30, and new radio speculation is this channel's strongest lane.",
-   "angle": "A Short in the 2026-12-24 or 2026-12-31 YouTube week. Show the four filing pages and point out that the label says UHF digital transceiver, not amateur. Explain why that matters and that a filing is not a product yet. Invite viewers to guess. This keeps the channel's FCC-watch habit going without repeating the already-pitched amateur transceiver filing."
+   "why_now": "HamSCI's Meteor Scatter QSO Party runs December 13 to 15 and is asking for both operators and listening stations, so even a ham with a modest station can take part this weekend.",
+   "angle": "Release as a Short right after the OPEN 2026-12-10 YouTube slot, ahead of the weekend. Quick explainer of what meteor scatter is, that monitoring counts, and where to sign up. Our best Short ever was a contest-weekend hype clip, so lean into the event energy."
   }
  ],
  "rising": [
   {
    "topic": "CW/Morse",
-   "lift": 1.6,
-   "recent_posts": 59
+   "lift": 1.58,
+   "recent_posts": 58
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.42,
-   "recent_posts": 85
+   "lift": 1.38,
+   "recent_posts": 82
   },
   {
    "topic": "Digital Modes",
-   "lift": 1.34,
-   "recent_posts": 83
+   "lift": 1.32,
+   "recent_posts": 81
   },
   {
    "topic": "HF Radios",
+   "lift": 1.32,
+   "recent_posts": 174
+  },
+  {
+   "topic": "Budget Radios",
    "lift": 1.29,
-   "recent_posts": 176
+   "recent_posts": 18
+  },
+  {
+   "topic": "SDR and Scanning",
+   "lift": 1.25,
+   "recent_posts": 81
   }
  ],
  "team": [

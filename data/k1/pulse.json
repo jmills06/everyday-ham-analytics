@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-06T12:41:53Z",
- "generated_at": "2026-12-06T12:41:53Z",
+ "fetched_at": "2026-12-07T10:32:21Z",
+ "generated_at": "2026-12-07T10:30:52Z",
  "base_2x": 0.204,
- "base_n": 1339,
+ "base_n": 1337,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
@@ -38,9 +38,9 @@
   },
   {
    "topic": "Emergency Comms and ARES",
-   "competitor_share": 0.042,
-   "competitor_2x": 0.24,
-   "competitor_n": 54,
+   "competitor_share": 0.041,
+   "competitor_2x": 0.25,
+   "competitor_n": 53,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -86,7 +86,7 @@
   },
   {
    "topic": "VHF/UHF and Handhelds",
-   "competitor_share": 0.103,
+   "competitor_share": 0.104,
    "competitor_2x": 0.25,
    "competitor_n": 135,
    "own_share": 0.157,
@@ -102,9 +102,9 @@
   },
   {
    "topic": "Budget Radios",
-   "competitor_share": 0.076,
+   "competitor_share": 0.075,
    "competitor_2x": 0.28,
-   "competitor_n": 98,
+   "competitor_n": 97,
    "own_share": 0.029,
    "own_ratio": null
   },
@@ -128,7 +128,7 @@
    "topic": "Portable Power and Batteries",
    "competitor_share": 0.047,
    "competitor_2x": 0.2,
-   "competitor_n": 76,
+   "competitor_n": 75,
    "own_share": 0.0,
    "own_ratio": null
   },
@@ -151,14 +151,14 @@
   {
    "topic": "Meshtastic and Mesh Networks",
    "competitor_share": 0.058,
-   "competitor_2x": 0.39,
-   "competitor_n": 74,
+   "competitor_2x": 0.4,
+   "competitor_n": 73,
    "own_share": 0.014,
    "own_ratio": null
   },
   {
    "topic": "Logging and Software",
-   "competitor_share": 0.055,
+   "competitor_share": 0.056,
    "competitor_2x": 0.29,
    "competitor_n": 68,
    "own_share": 0.143,
@@ -214,7 +214,7 @@
   },
   {
    "topic": "Interviews",
-   "competitor_share": 0.041,
+   "competitor_share": 0.042,
    "competitor_2x": 0.21,
    "competitor_n": 57,
    "own_share": 0.043,
@@ -224,23 +224,23 @@
  "competitor_rising": [
   {
    "topic": "Digital Modes",
-   "lift": 2.64
+   "lift": 2.75
   },
   {
    "topic": "Budget Radios",
-   "lift": 1.84
+   "lift": 2.14
   },
   {
    "topic": "Portable Power and Batteries",
-   "lift": 1.78
+   "lift": 1.64
   },
   {
    "topic": "POTA/SOTA and Parks",
-   "lift": 1.21
+   "lift": 1.26
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 4.0
+   "lift": 3.87
   }
  ]
 }
