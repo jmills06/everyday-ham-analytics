@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-08T05:00:40Z",
+  "fetched_at": "2026-12-08T17:00:51Z",
   "window_days": 30,
   "totals": {
     "revenue": 221.05,
-    "monetized_plays": 16320,
+    "monetized_plays": 16322,
     "rpm": 3.2,
     "rpm_engaged": 6.7,
     "daily_avg": 7.37,
@@ -204,8 +204,8 @@
       "date": "2026-12-04",
       "revenue": 5.0,
       "cpm": 10.78,
-      "playback_cpm": 23.97,
-      "monetized_plays": 328
+      "playback_cpm": 23.82,
+      "monetized_plays": 330
     },
     {
       "date": "2026-12-05",
@@ -262,17 +262,17 @@
     {
       "video_id": "kuN7OPls0W0",
       "revenue": 25.66,
-      "views": 15111
+      "views": 15110
     },
     {
       "video_id": "-YIabHNhRkg",
       "revenue": 24.66,
-      "views": 8402
+      "views": 8401
     },
     {
       "video_id": "JV4nTSKaWgY",
       "revenue": 12.27,
-      "views": 2378
+      "views": 2377
     },
     {
       "video_id": "zPF5xul_Tyc",

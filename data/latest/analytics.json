@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T05:00:40Z",
+  "fetched_at": "2026-12-08T17:00:51Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -13,8 +13,8 @@
     "likes": 988,
     "comments": 123,
     "shares": 152,
-    "subscribed_views": 7143,
-    "not_subscribed_views": 62016
+    "subscribed_views": 7141,
+    "not_subscribed_views": 62013
   },
   "daily": [
     {
@@ -360,7 +360,7 @@
       "views": 1458,
       "watch_minutes": 3807,
       "avg_view_duration_sec": 310,
-      "avg_view_pct": 20.6,
+      "avg_view_pct": 20.7,
       "subs_gained": 9,
       "subs_lost": 2,
       "likes": 19,
@@ -385,11 +385,11 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 46408
+      "views": 46404
     },
     {
       "source": "YT_SEARCH",
-      "views": 13611
+      "views": 13613
     },
     {
       "source": "RELATED_VIDEO",
@@ -397,7 +397,7 @@
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 1961
+      "views": 1958
     },
     {
       "source": "EXT_URL",
@@ -405,11 +405,11 @@
     },
     {
       "source": "YT_CHANNEL",
-      "views": 743
+      "views": 745
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 559
+      "views": 558
     },
     {
       "source": "NOTIFICATION",
@@ -417,7 +417,7 @@
     },
     {
       "source": "SHORTS",
-      "views": 367
+      "views": 366
     },
     {
       "source": "PLAYLIST",
@@ -449,13 +449,13 @@
     },
     {
       "video_id": "kuN7OPls0W0",
-      "views": 15111,
+      "views": 15110,
       "watch_hours": 225.6,
       "likes": 169
     },
     {
       "video_id": "-YIabHNhRkg",
-      "views": 8402,
+      "views": 8401,
       "watch_hours": 166.1,
       "likes": 196
     },
@@ -467,8 +467,8 @@
     },
     {
       "video_id": "JV4nTSKaWgY",
-      "views": 2378,
-      "watch_hours": 144.1,
+      "views": 2377,
+      "watch_hours": 144.0,
       "likes": 25
     }
   ],
