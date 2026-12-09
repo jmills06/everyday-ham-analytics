@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09T05:00:35Z",
+  "fetched_at": "2026-12-09T17:00:43Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -14,7 +14,7 @@
     "comments": 109,
     "shares": 131,
     "subscribed_views": 6542,
-    "not_subscribed_views": 53459
+    "not_subscribed_views": 53455
   },
   "daily": [
     {
@@ -385,11 +385,11 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 38221
+      "views": 38219
     },
     {
       "source": "YT_SEARCH",
-      "views": 13448
+      "views": 13445
     },
     {
       "source": "RELATED_VIDEO",
@@ -397,11 +397,11 @@
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 1662
+      "views": 1663
     },
     {
       "source": "EXT_URL",
-      "views": 1062
+      "views": 1063
     },
     {
       "source": "YT_CHANNEL",
@@ -413,7 +413,7 @@
     },
     {
       "source": "SHORTS",
-      "views": 366
+      "views": 365
     },
     {
       "source": "NOTIFICATION",
@@ -661,7 +661,7 @@
     },
     {
       "term": "icom id-5200",
-      "views": 278
+      "views": 277
     },
     {
       "term": "icom x-026",
