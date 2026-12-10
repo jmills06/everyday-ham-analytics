@@ -1,28 +1,28 @@
 {
-  "fetched_at": "2026-12-10T05:00:34Z",
+  "fetched_at": "2026-12-10T17:00:36Z",
   "window_days": 30,
   "totals": {
-    "revenue": 200.83,
-    "monetized_plays": 13756,
+    "revenue": 200.94,
+    "monetized_plays": 13757,
     "rpm": 3.51,
     "rpm_engaged": 7.49,
-    "daily_avg": 6.69,
+    "daily_avg": 6.7,
     "projected_monthly": 142.46,
     "projection_basis_days": 7
   },
   "best_day": {
     "date": "2026-11-20",
     "revenue": 27.35,
-    "cpm": 12.04,
-    "playback_cpm": 24.49,
-    "monetized_plays": 1804
+    "cpm": 12.01,
+    "playback_cpm": 24.41,
+    "monetized_plays": 1803
   },
   "daily": [
     {
       "date": "2026-11-10",
       "revenue": 4.24,
-      "cpm": 11.15,
-      "playback_cpm": 19.0,
+      "cpm": 11.12,
+      "playback_cpm": 18.95,
       "monetized_plays": 386
     },
     {
@@ -35,8 +35,8 @@
     {
       "date": "2026-11-12",
       "revenue": 2.44,
-      "cpm": 7.41,
-      "playback_cpm": 13.8,
+      "cpm": 7.38,
+      "playback_cpm": 13.71,
       "monetized_plays": 277
     },
     {
@@ -50,14 +50,14 @@
       "date": "2026-11-14",
       "revenue": 3.15,
       "cpm": 10.04,
-      "playback_cpm": 18.62,
+      "playback_cpm": 18.55,
       "monetized_plays": 276
     },
     {
       "date": "2026-11-15",
       "revenue": 3.12,
-      "cpm": 11.81,
-      "playback_cpm": 22.11,
+      "cpm": 11.91,
+      "playback_cpm": 22.01,
       "monetized_plays": 243
     },
     {
@@ -70,69 +70,69 @@
     {
       "date": "2026-11-17",
       "revenue": 2.82,
-      "cpm": 13.57,
-      "playback_cpm": 33.0,
+      "cpm": 13.53,
+      "playback_cpm": 32.89,
       "monetized_plays": 146
     },
     {
       "date": "2026-11-18",
       "revenue": 2.26,
-      "cpm": 19.45,
-      "playback_cpm": 34.2,
+      "cpm": 19.41,
+      "playback_cpm": 34.14,
       "monetized_plays": 112
     },
     {
       "date": "2026-11-19",
       "revenue": 2.97,
-      "cpm": 14.59,
-      "playback_cpm": 23.02,
+      "cpm": 14.4,
+      "playback_cpm": 22.73,
       "monetized_plays": 204
     },
     {
       "date": "2026-11-20",
       "revenue": 27.35,
-      "cpm": 12.04,
-      "playback_cpm": 24.49,
-      "monetized_plays": 1804
+      "cpm": 12.01,
+      "playback_cpm": 24.41,
+      "monetized_plays": 1803
     },
     {
       "date": "2026-11-21",
       "revenue": 24.8,
-      "cpm": 12.36,
-      "playback_cpm": 23.58,
+      "cpm": 12.3,
+      "playback_cpm": 23.45,
       "monetized_plays": 1756
     },
     {
       "date": "2026-11-22",
       "revenue": 22.82,
-      "cpm": 10.99,
-      "playback_cpm": 21.26,
+      "cpm": 10.93,
+      "playback_cpm": 21.12,
       "monetized_plays": 1752
     },
     {
       "date": "2026-11-23",
       "revenue": 16.98,
-      "cpm": 12.59,
-      "playback_cpm": 23.9,
+      "cpm": 12.54,
+      "playback_cpm": 23.76,
       "monetized_plays": 1181
     },
     {
       "date": "2026-11-24",
       "revenue": 9.27,
-      "cpm": 11.65,
-      "playback_cpm": 21.71,
+      "cpm": 11.54,
+      "playback_cpm": 21.48,
       "monetized_plays": 720
     },
     {
       "date": "2026-11-25",
-      "revenue": 6.62,
+      "revenue": 6.61,
       "cpm": 13.57,
       "playback_cpm": 23.4,
       "monetized_plays": 478
     },
     {
       "date": "2026-11-26",
-      "revenue": 3.7,
+      "revenue": 3.68,
       "cpm": 12.46,
       "playback_cpm": 20.36,
       "monetized_plays": 301
@@ -146,21 +146,21 @@
     },
     {
       "date": "2026-11-28",
-      "revenue": 8.66,
+      "revenue": 8.72,
       "cpm": 15.49,
-      "playback_cpm": 34.51,
+      "playback_cpm": 34.52,
       "monetized_plays": 408
     },
     {
       "date": "2026-11-29",
-      "revenue": 3.9,
+      "revenue": 3.96,
       "cpm": 11.3,
       "playback_cpm": 21.22,
       "monetized_plays": 293
     },
     {
       "date": "2026-11-30",
-      "revenue": 3.45,
+      "revenue": 3.47,
       "cpm": 14.33,
       "playback_cpm": 26.26,
       "monetized_plays": 216
@@ -204,8 +204,8 @@
       "date": "2026-12-06",
       "revenue": 2.31,
       "cpm": 9.31,
-      "playback_cpm": 19.38,
-      "monetized_plays": 186
+      "playback_cpm": 19.17,
+      "monetized_plays": 188
     },
     {
       "date": "2026-12-07",
@@ -218,7 +218,7 @@
   "ad_types": [
     {
       "type": "auctionTrueviewInstream",
-      "gross_revenue": 231.51
+      "gross_revenue": 230.44
     },
     {
       "type": "auctionInstream",
@@ -226,11 +226,11 @@
     },
     {
       "type": "auctionBumperInstream",
-      "gross_revenue": 29.54
+      "gross_revenue": 29.51
     },
     {
       "type": "auctionDisplay",
-      "gross_revenue": 26.32
+      "gross_revenue": 26.27
     },
     {
       "type": "reservedInstream",
@@ -238,7 +238,7 @@
     },
     {
       "type": "unknown",
-      "gross_revenue": 0.91
+      "gross_revenue": 0.9
     },
     {
       "type": "reservedDisplay",
@@ -266,7 +266,7 @@
     },
     {
       "video_id": "zPF5xul_Tyc",
-      "revenue": 11.55,
+      "revenue": 11.63,
       "views": 2408
     },
     {

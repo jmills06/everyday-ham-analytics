@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T05:00:34Z",
+  "fetched_at": "2026-12-10T17:00:36Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -14,7 +14,7 @@
     "comments": 103,
     "shares": 122,
     "subscribed_views": 6406,
-    "not_subscribed_views": 50872
+    "not_subscribed_views": 50864
   },
   "daily": [
     {
@@ -385,11 +385,11 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 36115
+      "views": 36109
     },
     {
       "source": "YT_SEARCH",
-      "views": 13246
+      "views": 13249
     },
     {
       "source": "RELATED_VIDEO",
@@ -397,7 +397,7 @@
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 1543
+      "views": 1540
     },
     {
       "source": "EXT_URL",
@@ -409,11 +409,11 @@
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 491
+      "views": 490
     },
     {
       "source": "SHORTS",
-      "views": 346
+      "views": 345
     },
     {
       "source": "NOTIFICATION",
@@ -475,11 +475,11 @@
   "search_terms": [
     {
       "term": "ham radio",
-      "views": 890
+      "views": 892
     },
     {
       "term": "icom 7110",
-      "views": 498
+      "views": 500
     },
     {
       "term": "amateur radio",
@@ -487,7 +487,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 334
+      "views": 335
     },
     {
       "term": "xiegu g7250",
@@ -569,7 +569,7 @@
   "search_terms_365": [
     {
       "term": "ham radio",
-      "views": 1947
+      "views": 1949
     },
     {
       "term": "meshtastic",
@@ -581,7 +581,7 @@
     },
     {
       "term": "icom 7110",
-      "views": 956
+      "views": 958
     },
     {
       "term": "xiegu g7250",
@@ -597,7 +597,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 701
+      "views": 702
     },
     {
       "term": "kenwood tm-d750a",
@@ -613,7 +613,7 @@
     },
     {
       "term": "meshtastic solar node",
-      "views": 449
+      "views": 450
     },
     {
       "term": "dayton hamvention 2026",
