@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T12:42:54Z",
+ "fetched_at": "2026-12-11T12:42:47Z",
  "brief_date": "2026-12-07",
  "ideas": [
   {
@@ -84,23 +84,28 @@
  "rising": [
   {
    "topic": "CW/Morse",
-   "lift": 1.44,
-   "recent_posts": 55
+   "lift": 1.47,
+   "recent_posts": 56
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.43,
-   "recent_posts": 88
+   "lift": 1.42,
+   "recent_posts": 89
   },
   {
-   "topic": "SDR and Scanning",
-   "lift": 1.22,
-   "recent_posts": 84
+   "topic": "Interviews",
+   "lift": 1.33,
+   "recent_posts": 17
   },
   {
    "topic": "HF Radios",
-   "lift": 1.21,
-   "recent_posts": 172
+   "lift": 1.26,
+   "recent_posts": 176
+  },
+  {
+   "topic": "SDR and Scanning",
+   "lift": 1.23,
+   "recent_posts": 85
   },
   {
    "topic": "Budget Radios",
@@ -149,10 +154,6 @@
  "upcoming": [],
  "open_slots": [
   {
-   "date": "2026-12-10",
-   "kind": "youtube"
-  },
-  {
    "date": "2026-12-17",
    "kind": "youtube"
   },
@@ -171,6 +172,10 @@
   {
    "date": "2027-01-07",
    "kind": "podcast"
+  },
+  {
+   "date": "2027-01-14",
+   "kind": "youtube"
   }
  ]
 }
