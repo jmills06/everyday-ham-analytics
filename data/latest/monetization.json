@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-11T05:00:42Z",
+  "fetched_at": "2026-12-11T17:00:45Z",
   "window_days": 30,
   "totals": {
-    "revenue": 201.17,
+    "revenue": 201.2,
     "monetized_plays": 13735,
     "rpm": 3.52,
     "rpm_engaged": 7.51,
@@ -12,7 +12,7 @@
   },
   "best_day": {
     "date": "2026-11-20",
-    "revenue": 27.35,
+    "revenue": 27.3,
     "cpm": 12.01,
     "playback_cpm": 24.41,
     "monetized_plays": 1803
@@ -20,14 +20,14 @@
   "daily": [
     {
       "date": "2026-11-11",
-      "revenue": 2.23,
+      "revenue": 2.24,
       "cpm": 9.18,
       "playback_cpm": 18.32,
       "monetized_plays": 206
     },
     {
       "date": "2026-11-12",
-      "revenue": 2.44,
+      "revenue": 2.46,
       "cpm": 7.38,
       "playback_cpm": 13.71,
       "monetized_plays": 277
@@ -41,14 +41,14 @@
     },
     {
       "date": "2026-11-14",
-      "revenue": 3.15,
+      "revenue": 3.17,
       "cpm": 10.04,
       "playback_cpm": 18.55,
       "monetized_plays": 276
     },
     {
       "date": "2026-11-15",
-      "revenue": 3.12,
+      "revenue": 3.13,
       "cpm": 11.91,
       "playback_cpm": 22.01,
       "monetized_plays": 243
@@ -83,28 +83,28 @@
     },
     {
       "date": "2026-11-20",
-      "revenue": 27.35,
+      "revenue": 27.3,
       "cpm": 12.01,
       "playback_cpm": 24.41,
       "monetized_plays": 1803
     },
     {
       "date": "2026-11-21",
-      "revenue": 24.8,
+      "revenue": 24.79,
       "cpm": 12.3,
       "playback_cpm": 23.45,
       "monetized_plays": 1756
     },
     {
       "date": "2026-11-22",
-      "revenue": 22.82,
+      "revenue": 22.79,
       "cpm": 10.93,
       "playback_cpm": 21.12,
       "monetized_plays": 1752
     },
     {
       "date": "2026-11-23",
-      "revenue": 16.98,
+      "revenue": 17.04,
       "cpm": 12.54,
       "playback_cpm": 23.76,
       "monetized_plays": 1181
@@ -256,12 +256,12 @@
   "top_earning_videos": [
     {
       "video_id": "ZDMf0apdTXw",
-      "revenue": 77.01,
+      "revenue": 77.02,
       "views": 17991
     },
     {
       "video_id": "-YIabHNhRkg",
-      "revenue": 25.16,
+      "revenue": 25.09,
       "views": 8692
     },
     {
@@ -271,13 +271,13 @@
     },
     {
       "video_id": "bdy9Dgqr4Uw",
-      "revenue": 11.53,
+      "revenue": 11.57,
       "views": 4237
     },
     {
       "video_id": "810NZu3qTNA",
       "revenue": 11.32,
-      "views": 1966
+      "views": 1964
     }
   ]
 }
