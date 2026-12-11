@@ -162,15 +162,15 @@
 {"date": "2026-11-16", "revenue": 1.53, "cpm": 10.5, "playback_cpm": 23.62, "monetized_plays": 108}
 {"date": "2026-11-17", "revenue": 2.82, "cpm": 13.53, "playback_cpm": 32.89, "monetized_plays": 146}
 {"date": "2026-11-18", "revenue": 2.26, "cpm": 19.41, "playback_cpm": 34.14, "monetized_plays": 112}
-{"date": "2026-11-19", "revenue": 2.97, "cpm": 14.4, "playback_cpm": 22.73, "monetized_plays": 204}
+{"date": "2026-11-19", "revenue": 2.96, "cpm": 14.4, "playback_cpm": 22.73, "monetized_plays": 204}
 {"date": "2026-11-20", "revenue": 27.35, "cpm": 12.01, "playback_cpm": 24.41, "monetized_plays": 1803}
 {"date": "2026-11-21", "revenue": 24.8, "cpm": 12.3, "playback_cpm": 23.45, "monetized_plays": 1756}
 {"date": "2026-11-22", "revenue": 22.82, "cpm": 10.93, "playback_cpm": 21.12, "monetized_plays": 1752}
 {"date": "2026-11-23", "revenue": 16.98, "cpm": 12.54, "playback_cpm": 23.76, "monetized_plays": 1181}
-{"date": "2026-11-24", "revenue": 9.27, "cpm": 11.54, "playback_cpm": 21.48, "monetized_plays": 720}
+{"date": "2026-11-24", "revenue": 9.24, "cpm": 11.54, "playback_cpm": 21.48, "monetized_plays": 720}
 {"date": "2026-11-25", "revenue": 6.61, "cpm": 13.57, "playback_cpm": 23.4, "monetized_plays": 478}
 {"date": "2026-11-26", "revenue": 3.68, "cpm": 12.46, "playback_cpm": 20.36, "monetized_plays": 301}
-{"date": "2026-11-27", "revenue": 8.41, "cpm": 12.71, "playback_cpm": 31.62, "monetized_plays": 434}
+{"date": "2026-11-27", "revenue": 8.42, "cpm": 12.71, "playback_cpm": 31.62, "monetized_plays": 434}
 {"date": "2026-11-28", "revenue": 8.72, "cpm": 15.49, "playback_cpm": 34.52, "monetized_plays": 408}
 {"date": "2026-11-29", "revenue": 3.96, "cpm": 11.3, "playback_cpm": 21.22, "monetized_plays": 293}
 {"date": "2026-11-30", "revenue": 3.47, "cpm": 14.33, "playback_cpm": 26.26, "monetized_plays": 216}
@@ -181,3 +181,4 @@
 {"date": "2026-12-05", "revenue": 3.12, "cpm": 11.75, "playback_cpm": 22.77, "monetized_plays": 222}
 {"date": "2026-12-06", "revenue": 2.31, "cpm": 9.31, "playback_cpm": 19.17, "monetized_plays": 188}
 {"date": "2026-12-07", "revenue": 2.24, "cpm": 9.86, "playback_cpm": 18.71, "monetized_plays": 195}
+{"date": "2026-12-08", "revenue": 4.5, "cpm": 12.4, "playback_cpm": 20.99, "monetized_plays": 364}
