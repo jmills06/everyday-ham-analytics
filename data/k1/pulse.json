@@ -1,23 +1,23 @@
 {
- "fetched_at": "2026-12-11T12:42:47Z",
- "generated_at": "2026-12-11T12:42:47Z",
+ "fetched_at": "2026-12-12T12:43:45Z",
+ "generated_at": "2026-12-12T12:43:45Z",
  "base_2x": 0.206,
- "base_n": 1338,
+ "base_n": 1341,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
-   "competitor_share": 0.078,
-   "competitor_2x": 0.1,
-   "competitor_n": 104,
-   "own_share": 0.083,
+   "competitor_share": 0.077,
+   "competitor_2x": 0.09,
+   "competitor_n": 102,
+   "own_share": 0.085,
    "own_ratio": 0.38
   },
   {
    "topic": "Field Day and Contests",
    "competitor_share": 0.021,
    "competitor_2x": 0.04,
-   "competitor_n": 68,
-   "own_share": 0.097,
+   "competitor_n": 67,
+   "own_share": 0.099,
    "own_ratio": 0.42
   },
   {
@@ -38,7 +38,7 @@
   },
   {
    "topic": "Emergency Comms and ARES",
-   "competitor_share": 0.041,
+   "competitor_share": 0.04,
    "competitor_2x": 0.26,
    "competitor_n": 54,
    "own_share": 0.014,
@@ -46,25 +46,25 @@
   },
   {
    "topic": "Digital Modes",
-   "competitor_share": 0.045,
-   "competitor_2x": 0.22,
-   "competitor_n": 63,
+   "competitor_share": 0.044,
+   "competitor_2x": 0.23,
+   "competitor_n": 62,
    "own_share": 0.042,
    "own_ratio": null
   },
   {
    "topic": "APRS",
    "competitor_share": 0.009,
-   "competitor_2x": 0.12,
-   "competitor_n": 32,
+   "competitor_2x": 0.15,
+   "competitor_n": 33,
    "own_share": 0.028,
    "own_ratio": null
   },
   {
    "topic": "CW/Morse",
    "competitor_share": 0.016,
-   "competitor_2x": 0.11,
-   "competitor_n": 27,
+   "competitor_2x": 0.12,
+   "competitor_n": 26,
    "own_share": 0.042,
    "own_ratio": null
   },
@@ -79,17 +79,17 @@
   {
    "topic": "HF Radios",
    "competitor_share": 0.099,
-   "competitor_2x": 0.28,
+   "competitor_2x": 0.29,
    "competitor_n": 148,
-   "own_share": 0.111,
+   "own_share": 0.113,
    "own_ratio": 3.08
   },
   {
    "topic": "VHF/UHF and Handhelds",
-   "competitor_share": 0.1,
+   "competitor_share": 0.099,
    "competitor_2x": 0.25,
-   "competitor_n": 133,
-   "own_share": 0.153,
+   "competitor_n": 132,
+   "own_share": 0.169,
    "own_ratio": 2.35
   },
   {
@@ -97,7 +97,7 @@
    "competitor_share": 0.04,
    "competitor_2x": 0.53,
    "competitor_n": 53,
-   "own_share": 0.194,
+   "own_share": 0.197,
    "own_ratio": 3.42
   },
   {
@@ -118,10 +118,10 @@
   },
   {
    "topic": "Antennas",
-   "competitor_share": 0.164,
-   "competitor_2x": 0.2,
-   "competitor_n": 222,
-   "own_share": 0.139,
+   "competitor_share": 0.163,
+   "competitor_2x": 0.19,
+   "competitor_n": 221,
+   "own_share": 0.141,
    "own_ratio": 0.82
   },
   {
@@ -134,9 +134,9 @@
   },
   {
    "topic": "Station Setup and Coax",
-   "competitor_share": 0.056,
-   "competitor_2x": 0.21,
-   "competitor_n": 63,
+   "competitor_share": 0.057,
+   "competitor_2x": 0.2,
+   "competitor_n": 64,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -158,25 +158,25 @@
   },
   {
    "topic": "Logging and Software",
-   "competitor_share": 0.056,
-   "competitor_2x": 0.3,
-   "competitor_n": 69,
-   "own_share": 0.139,
-   "own_ratio": 1.41
+   "competitor_share": 0.055,
+   "competitor_2x": 0.31,
+   "competitor_n": 70,
+   "own_share": 0.141,
+   "own_ratio": 1.03
   },
   {
    "topic": "Homebrew and Kits",
    "competitor_share": 0.1,
    "competitor_2x": 0.19,
    "competitor_n": 119,
-   "own_share": 0.083,
+   "own_share": 0.07,
    "own_ratio": 0.49
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "competitor_share": 0.032,
-   "competitor_2x": 0.29,
-   "competitor_n": 35,
+   "competitor_share": 0.031,
+   "competitor_2x": 0.26,
+   "competitor_n": 34,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -193,7 +193,7 @@
    "competitor_share": 0.072,
    "competitor_2x": 0.17,
    "competitor_n": 90,
-   "own_share": 0.208,
+   "own_share": 0.211,
    "own_ratio": 1.51
   },
   {
@@ -206,37 +206,37 @@
   },
   {
    "topic": "Ham Radio News and FCC",
-   "competitor_share": 0.041,
+   "competitor_share": 0.04,
    "competitor_2x": 0.38,
    "competitor_n": 52,
-   "own_share": 0.069,
+   "own_share": 0.07,
    "own_ratio": null
   },
   {
    "topic": "Interviews",
    "competitor_share": 0.041,
    "competitor_2x": 0.21,
-   "competitor_n": 58,
+   "competitor_n": 57,
    "own_share": 0.042,
    "own_ratio": null
   }
  ],
  "competitor_rising": [
   {
-   "topic": "Budget Radios",
-   "lift": 1.98
-  },
-  {
    "topic": "Digital Modes",
-   "lift": 2.7
+   "lift": 2.81
   },
   {
-   "topic": "Portable Power and Batteries",
-   "lift": 1.48
+   "topic": "Budget Radios",
+   "lift": 1.78
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 2.92
+   "lift": 2.1
+  },
+  {
+   "topic": "Portable Power and Batteries",
+   "lift": 1.32
   },
   {
    "topic": "Getting Licensed and New Hams",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T12:42:47Z",
+ "fetched_at": "2026-12-12T12:43:45Z",
  "brief_date": "2026-12-07",
  "ideas": [
   {
@@ -83,34 +83,29 @@
  ],
  "rising": [
   {
-   "topic": "CW/Morse",
-   "lift": 1.47,
-   "recent_posts": 56
+   "topic": "Ham Radio News and FCC",
+   "lift": 1.56,
+   "recent_posts": 95
   },
   {
-   "topic": "Ham Radio News and FCC",
-   "lift": 1.42,
-   "recent_posts": 89
+   "topic": "Meshtastic and Mesh Networks",
+   "lift": 1.44,
+   "recent_posts": 13
   },
   {
    "topic": "Interviews",
-   "lift": 1.33,
-   "recent_posts": 17
+   "lift": 1.42,
+   "recent_posts": 18
+  },
+  {
+   "topic": "CW/Morse",
+   "lift": 1.36,
+   "recent_posts": 51
   },
   {
    "topic": "HF Radios",
-   "lift": 1.26,
-   "recent_posts": 176
-  },
-  {
-   "topic": "SDR and Scanning",
-   "lift": 1.23,
-   "recent_posts": 85
-  },
-  {
-   "topic": "Budget Radios",
-   "lift": 1.21,
-   "recent_posts": 18
+   "lift": 1.25,
+   "recent_posts": 173
   }
  ],
  "team": [
