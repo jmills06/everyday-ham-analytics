@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T10:32:55Z",
+ "fetched_at": "2026-12-14T12:44:47Z",
  "brief_date": "2026-12-14",
  "ideas": [
   {
@@ -77,7 +77,7 @@
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.6,
+   "lift": 1.55,
    "recent_posts": 94
   },
   {
@@ -87,18 +87,13 @@
   },
   {
    "topic": "CW/Morse",
-   "lift": 1.32,
+   "lift": 1.26,
    "recent_posts": 48
   },
   {
    "topic": "Meshtastic and Mesh Networks",
    "lift": 1.22,
    "recent_posts": 11
-  },
-  {
-   "topic": "HF Radios",
-   "lift": 1.21,
-   "recent_posts": 162
   },
   {
    "topic": "Budget Radios",

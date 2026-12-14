@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-14T10:32:55Z",
- "generated_at": "2026-12-14T10:30:51Z",
+ "fetched_at": "2026-12-14T12:44:47Z",
+ "generated_at": "2026-12-14T12:44:47Z",
  "base_2x": 0.207,
- "base_n": 1338,
+ "base_n": 1339,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
@@ -39,8 +39,8 @@
   {
    "topic": "Emergency Comms and ARES",
    "competitor_share": 0.041,
-   "competitor_2x": 0.26,
-   "competitor_n": 54,
+   "competitor_2x": 0.25,
+   "competitor_n": 55,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -224,27 +224,27 @@
  "competitor_rising": [
   {
    "topic": "Budget Radios",
-   "lift": 1.67
+   "lift": 1.66
   },
   {
    "topic": "Digital Modes",
-   "lift": 2.5
+   "lift": 2.46
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 1.91
+   "lift": 1.89
   },
   {
    "topic": "Portable Power and Batteries",
    "lift": 1.31
   },
   {
-   "topic": "POTA/SOTA and Parks",
-   "lift": 1.25
-  },
-  {
    "topic": "Getting Licensed and New Hams",
    "lift": 2.29
+  },
+  {
+   "topic": "POTA/SOTA and Parks",
+   "lift": 1.23
   }
  ]
 }
