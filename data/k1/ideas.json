@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T12:42:46Z",
+ "fetched_at": "2026-12-16T12:43:49Z",
  "brief_date": "2026-12-14",
  "ideas": [
   {
@@ -77,12 +77,22 @@
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.61,
-   "recent_posts": 95
+   "lift": 1.66,
+   "recent_posts": 98
   },
   {
    "topic": "Interviews",
-   "lift": 1.58,
+   "lift": 1.5,
+   "recent_posts": 18
+  },
+  {
+   "topic": "Budget Radios",
+   "lift": 1.36,
+   "recent_posts": 19
+  },
+  {
+   "topic": "Portable Power and Batteries",
+   "lift": 1.36,
    "recent_posts": 19
   },
   {
@@ -91,19 +101,9 @@
    "recent_posts": 49
   },
   {
-   "topic": "Budget Radios",
-   "lift": 1.29,
-   "recent_posts": 18
-  },
-  {
-   "topic": "Meshtastic and Mesh Networks",
+   "topic": "New Radio Announcements",
    "lift": 1.22,
    "recent_posts": 11
-  },
-  {
-   "topic": "HF Radios",
-   "lift": 1.21,
-   "recent_posts": 166
   }
  ],
  "team": [

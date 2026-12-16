@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-15T12:42:46Z",
- "generated_at": "2026-12-15T12:42:46Z",
- "base_2x": 0.207,
- "base_n": 1342,
+ "fetched_at": "2026-12-16T12:43:49Z",
+ "generated_at": "2026-12-16T12:43:49Z",
+ "base_2x": 0.206,
+ "base_n": 1336,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
-   "competitor_share": 0.078,
+   "competitor_share": 0.079,
    "competitor_2x": 0.09,
    "competitor_n": 103,
    "own_share": 0.085,
@@ -31,8 +31,8 @@
   {
    "topic": "Nets and Repeaters",
    "competitor_share": 0.034,
-   "competitor_2x": 0.39,
-   "competitor_n": 44,
+   "competitor_2x": 0.4,
+   "competitor_n": 43,
    "own_share": 0.028,
    "own_ratio": null
   },
@@ -46,9 +46,9 @@
   },
   {
    "topic": "Digital Modes",
-   "competitor_share": 0.044,
-   "competitor_2x": 0.22,
-   "competitor_n": 63,
+   "competitor_share": 0.043,
+   "competitor_2x": 0.23,
+   "competitor_n": 62,
    "own_share": 0.042,
    "own_ratio": null
   },
@@ -56,7 +56,7 @@
    "topic": "APRS",
    "competitor_share": 0.009,
    "competitor_2x": 0.15,
-   "competitor_n": 33,
+   "competitor_n": 34,
    "own_share": 0.028,
    "own_ratio": null
   },
@@ -86,25 +86,25 @@
   },
   {
    "topic": "VHF/UHF and Handhelds",
-   "competitor_share": 0.098,
-   "competitor_2x": 0.26,
-   "competitor_n": 129,
+   "competitor_share": 0.097,
+   "competitor_2x": 0.25,
+   "competitor_n": 128,
    "own_share": 0.169,
    "own_ratio": 2.35
   },
   {
    "topic": "New Radio Announcements",
    "competitor_share": 0.039,
-   "competitor_2x": 0.53,
-   "competitor_n": 53,
+   "competitor_2x": 0.52,
+   "competitor_n": 52,
    "own_share": 0.197,
    "own_ratio": 3.42
   },
   {
    "topic": "Budget Radios",
    "competitor_share": 0.076,
-   "competitor_2x": 0.27,
-   "competitor_n": 98,
+   "competitor_2x": 0.26,
+   "competitor_n": 97,
    "own_share": 0.028,
    "own_ratio": null
   },
@@ -118,7 +118,7 @@
   },
   {
    "topic": "Antennas",
-   "competitor_share": 0.161,
+   "competitor_share": 0.162,
    "competitor_2x": 0.19,
    "competitor_n": 217,
    "own_share": 0.141,
@@ -134,7 +134,7 @@
   },
   {
    "topic": "Station Setup and Coax",
-   "competitor_share": 0.056,
+   "competitor_share": 0.057,
    "competitor_2x": 0.22,
    "competitor_n": 65,
    "own_share": 0.014,
@@ -143,8 +143,8 @@
   {
    "topic": "SDR and Scanning",
    "competitor_share": 0.009,
-   "competitor_2x": null,
-   "competitor_n": 7,
+   "competitor_2x": 0.38,
+   "competitor_n": 8,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -158,15 +158,15 @@
   },
   {
    "topic": "Logging and Software",
-   "competitor_share": 0.056,
+   "competitor_share": 0.059,
    "competitor_2x": 0.31,
-   "competitor_n": 70,
+   "competitor_n": 72,
    "own_share": 0.141,
    "own_ratio": 1.03
   },
   {
    "topic": "Homebrew and Kits",
-   "competitor_share": 0.1,
+   "competitor_share": 0.102,
    "competitor_2x": 0.2,
    "competitor_n": 122,
    "own_share": 0.07,
@@ -174,9 +174,9 @@
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "competitor_share": 0.031,
-   "competitor_2x": 0.26,
-   "competitor_n": 34,
+   "competitor_share": 0.029,
+   "competitor_2x": 0.28,
+   "competitor_n": 32,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -190,7 +190,7 @@
   },
   {
    "topic": "Hamfests and Hamvention",
-   "competitor_share": 0.072,
+   "competitor_share": 0.073,
    "competitor_2x": 0.17,
    "competitor_n": 90,
    "own_share": 0.211,
@@ -214,9 +214,9 @@
   },
   {
    "topic": "Interviews",
-   "competitor_share": 0.043,
+   "competitor_share": 0.044,
    "competitor_2x": 0.22,
-   "competitor_n": 58,
+   "competitor_n": 59,
    "own_share": 0.042,
    "own_ratio": null
   }
@@ -224,23 +224,23 @@
  "competitor_rising": [
   {
    "topic": "Budget Radios",
-   "lift": 1.61
-  },
-  {
-   "topic": "Emergency Comms and ARES",
-   "lift": 1.82
+   "lift": 1.63
   },
   {
    "topic": "Portable Power and Batteries",
-   "lift": 1.24
+   "lift": 1.27
+  },
+  {
+   "topic": "Emergency Comms and ARES",
+   "lift": 1.91
   },
   {
    "topic": "Digital Modes",
-   "lift": 2.39
+   "lift": 2.58
   },
   {
-   "topic": "POTA/SOTA and Parks",
-   "lift": 1.2
+   "topic": "Logging and Software",
+   "lift": 1.22
   },
   {
    "topic": "Getting Licensed and New Hams",
