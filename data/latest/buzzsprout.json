@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-15T17:00:38Z",
-  "total_downloads": 31272,
+  "fetched_at": "2026-12-16T05:00:37Z",
+  "total_downloads": 31297,
   "episode_count": 30,
   "episodes": [
     {
@@ -9,7 +9,7 @@
       "episode_number": 24,
       "published_at": "2026-12-03T08:00:00.000-05:00",
       "duration_sec": 4116,
-      "plays": 995
+      "plays": 1011
     },
     {
       "id": 20063496,
@@ -17,7 +17,7 @@
       "episode_number": 23,
       "published_at": "2026-11-05T09:00:00.000-05:00",
       "duration_sec": 3482,
-      "plays": 1320
+      "plays": 1322
     },
     {
       "id": 19925344,
@@ -57,7 +57,7 @@
       "episode_number": 18,
       "published_at": "2026-06-11T09:00:00.000-04:00",
       "duration_sec": 3475,
-      "plays": 1703
+      "plays": 1704
     },
     {
       "id": 19219333,
@@ -105,7 +105,7 @@
       "episode_number": 14,
       "published_at": "2026-02-05T10:00:00.000-05:00",
       "duration_sec": 3045,
-      "plays": 1412
+      "plays": 1413
     },
     {
       "id": 18470399,
@@ -161,7 +161,7 @@
       "episode_number": null,
       "published_at": "2025-08-24T21:00:00.000-04:00",
       "duration_sec": 1661,
-      "plays": 761
+      "plays": 762
     },
     {
       "id": 17625014,
@@ -225,7 +225,7 @@
       "episode_number": 3,
       "published_at": "2025-03-06T14:00:00.000-05:00",
       "duration_sec": 3825,
-      "plays": 651
+      "plays": 653
     },
     {
       "id": 16574585,
@@ -233,7 +233,7 @@
       "episode_number": 2,
       "published_at": "2025-02-06T11:00:00.000-05:00",
       "duration_sec": 3516,
-      "plays": 671
+      "plays": 672
     },
     {
       "id": 16408083,
@@ -241,7 +241,7 @@
       "episode_number": 1,
       "published_at": "2025-01-09T11:00:00.000-05:00",
       "duration_sec": 3518,
-      "plays": 727
+      "plays": 728
     }
   ]
 }
