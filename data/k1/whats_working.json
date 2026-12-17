@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-16T12:43:49Z",
- "generated_at": "2026-12-16T12:43:49Z",
+ "fetched_at": "2026-12-17T12:43:49Z",
+ "generated_at": "2026-12-17T12:43:48Z",
  "basis": "First-week views vs the median of the previous 10 uploads of the same format",
  "formats": {
   "video": {
@@ -49,8 +49,8 @@
     },
     {
      "topic": "Field Day and Contests",
-     "n": 5,
-     "median_ratio": 0.42,
+     "n": 6,
+     "median_ratio": 0.39,
      "share_above": 0.0
     },
     {
@@ -73,23 +73,23 @@
     },
     {
      "feature": "number_or_price=yes",
-     "n": 50,
-     "median_ratio": 1.25
+     "n": 51,
+     "median_ratio": 1.23
     },
     {
      "feature": "question=no",
-     "n": 49,
-     "median_ratio": 1.13
-    },
-    {
-     "feature": "all_caps_word=no",
-     "n": 48,
+     "n": 50,
      "median_ratio": 1.09
     },
     {
+     "feature": "all_caps_word=no",
+     "n": 49,
+     "median_ratio": 1.05
+    },
+    {
      "feature": "hamvention=no",
-     "n": 59,
-     "median_ratio": 0.88
+     "n": 60,
+     "median_ratio": 0.87
     },
     {
      "feature": "all_caps_word=yes",
@@ -108,8 +108,8 @@
     },
     {
      "feature": "brand=no",
-     "n": 31,
-     "median_ratio": 0.42
+     "n": 32,
+     "median_ratio": 0.4
     }
    ],
    "best_recent": [
@@ -152,19 +152,19 @@
      "ratio": 0.07
     },
     {
-     "title": "Paper QSL Cards: Still Worth Sending?",
-     "published": "2026-08-14",
-     "first_week": 69,
-     "ratio": 0.17
-    },
-    {
      "title": "QRV Ham Radio App: Live Spots and Band Alerts for Your Grid with Developer Adam K2CAT",
      "published": "2026-11-19",
      "first_week": 248,
      "ratio": 0.21
+    },
+    {
+     "title": "Easy Holiday Awards: Operating 12 Days of QRZ at 500w",
+     "published": "2026-12-08",
+     "first_week": 447,
+     "ratio": 0.27
     }
    ],
-   "uploads": 66
+   "uploads": 67
   },
   "episode": {
    "topics": [
