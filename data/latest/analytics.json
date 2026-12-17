@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T05:00:42Z",
+  "fetched_at": "2026-12-17T17:00:38Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -14,7 +14,7 @@
     "comments": 108,
     "shares": 120,
     "subscribed_views": 6531,
-    "not_subscribed_views": 49802
+    "not_subscribed_views": 49800
   },
   "daily": [
     {
@@ -385,19 +385,19 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 35609
+      "views": 35611
     },
     {
       "source": "YT_SEARCH",
-      "views": 13034
+      "views": 13039
     },
     {
       "source": "RELATED_VIDEO",
-      "views": 3204
+      "views": 3206
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 1474
+      "views": 1468
     },
     {
       "source": "EXT_URL",
@@ -405,11 +405,11 @@
     },
     {
       "source": "YT_CHANNEL",
-      "views": 791
+      "views": 790
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 454
+      "views": 453
     },
     {
       "source": "NOTIFICATION",
@@ -417,7 +417,7 @@
     },
     {
       "source": "SHORTS",
-      "views": 262
+      "views": 259
     },
     {
       "source": "PLAYLIST",
@@ -609,11 +609,11 @@
     },
     {
       "term": "ftdx101mp",
-      "views": 460
+      "views": 465
     },
     {
       "term": "meshtastic solar node",
-      "views": 440
+      "views": 438
     },
     {
       "term": "dayton hamvention 2026",
