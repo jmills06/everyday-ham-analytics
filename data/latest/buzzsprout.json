@@ -1,15 +1,23 @@
 {
-  "fetched_at": "2026-12-16T17:00:48Z",
-  "total_downloads": 31323,
-  "episode_count": 30,
+  "fetched_at": "2026-12-17T05:00:44Z",
+  "total_downloads": 31358,
+  "episode_count": 31,
   "episodes": [
+    {
+      "id": 20287182,
+      "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
+      "episode_number": null,
+      "published_at": "2026-12-17T09:00:00.000-05:00",
+      "duration_sec": 4052,
+      "plays": 1
+    },
     {
       "id": 20218470,
       "title": "Ep. 24 – 2027 Ham Radio Predictions: Will Yaesu Launch a New Radio? Icom, Xiegu and Custom Firmware",
       "episode_number": 24,
       "published_at": "2026-12-03T08:00:00.000-05:00",
       "duration_sec": 4116,
-      "plays": 1021
+      "plays": 1036
     },
     {
       "id": 20063496,
@@ -17,7 +25,7 @@
       "episode_number": 23,
       "published_at": "2026-11-05T09:00:00.000-05:00",
       "duration_sec": 3482,
-      "plays": 1322
+      "plays": 1324
     },
     {
       "id": 19925344,
@@ -41,7 +49,7 @@
       "episode_number": 20,
       "published_at": "2026-08-06T08:00:00.000-04:00",
       "duration_sec": 3740,
-      "plays": 1295
+      "plays": 1296
     },
     {
       "id": 19466291,
@@ -49,7 +57,7 @@
       "episode_number": 19,
       "published_at": "2026-07-09T08:00:00.000-04:00",
       "duration_sec": 3912,
-      "plays": 1484
+      "plays": 1485
     },
     {
       "id": 19328548,
@@ -57,7 +65,7 @@
       "episode_number": 18,
       "published_at": "2026-06-11T09:00:00.000-04:00",
       "duration_sec": 3475,
-      "plays": 1706
+      "plays": 1709
     },
     {
       "id": 19219333,
@@ -105,7 +113,7 @@
       "episode_number": 14,
       "published_at": "2026-02-05T10:00:00.000-05:00",
       "duration_sec": 3045,
-      "plays": 1413
+      "plays": 1414
     },
     {
       "id": 18470399,
@@ -113,7 +121,7 @@
       "episode_number": 13,
       "published_at": "2026-01-08T10:00:00.000-05:00",
       "duration_sec": 3568,
-      "plays": 1539
+      "plays": 1543
     },
     {
       "id": 18296133,
@@ -169,7 +177,7 @@
       "episode_number": 8,
       "published_at": "2025-08-07T17:00:00.000-04:00",
       "duration_sec": 3433,
-      "plays": 809
+      "plays": 810
     },
     {
       "id": 17571459,
@@ -185,7 +193,7 @@
       "episode_number": 7,
       "published_at": "2025-07-03T12:00:00.000-04:00",
       "duration_sec": 3954,
-      "plays": 879
+      "plays": 880
     },
     {
       "id": 17282578,
@@ -217,7 +225,7 @@
       "episode_number": 4,
       "published_at": "2025-04-03T20:00:00.000-04:00",
       "duration_sec": 3787,
-      "plays": 768
+      "plays": 771
     },
     {
       "id": 16745714,
@@ -225,7 +233,7 @@
       "episode_number": 3,
       "published_at": "2025-03-06T14:00:00.000-05:00",
       "duration_sec": 3825,
-      "plays": 653
+      "plays": 655
     },
     {
       "id": 16574585,
