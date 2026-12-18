@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T05:00:41Z",
+  "fetched_at": "2026-12-18T17:00:47Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -346,8 +346,8 @@
       "date": "2026-12-13",
       "views": 893,
       "watch_minutes": 1551,
-      "avg_view_duration_sec": 232,
-      "avg_view_pct": 20.8,
+      "avg_view_duration_sec": 230,
+      "avg_view_pct": 20.7,
       "subs_gained": 3,
       "subs_lost": 1,
       "likes": 10,
@@ -601,7 +601,7 @@
     },
     {
       "term": "kenwood tm-d750a",
-      "views": 534
+      "views": 533
     },
     {
       "term": "icom ic-7110",
@@ -613,7 +613,7 @@
     },
     {
       "term": "meshtastic solar node",
-      "views": 435
+      "views": 436
     },
     {
       "term": "dayton hamvention 2026",
@@ -633,7 +633,7 @@
     },
     {
       "term": "atas 120a antenna",
-      "views": 341
+      "views": 340
     },
     {
       "term": "icom",

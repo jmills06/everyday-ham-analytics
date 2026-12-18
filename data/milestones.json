@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:00:52Z",
+  "updated_at": "2026-12-18T17:00:58Z",
   "display_hours": 36,
   "events": [
     {
@@ -25,6 +25,12 @@
       "value": 30000,
       "reached_at": "2026-12-04T17:00:55Z",
       "actual_value": 30223
+    },
+    {
+      "metric": "Subscribers",
+      "value": 3000,
+      "reached_at": "2026-12-18T17:00:58Z",
+      "actual_value": 3000
     }
   ]
 }
