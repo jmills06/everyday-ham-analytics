@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T12:43:49Z",
+ "fetched_at": "2026-12-18T12:42:57Z",
  "brief_date": "2026-12-14",
  "ideas": [
   {
@@ -77,8 +77,13 @@
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.69,
-   "recent_posts": 98
+   "lift": 1.71,
+   "recent_posts": 102
+  },
+  {
+   "topic": "Portable Power and Batteries",
+   "lift": 1.5,
+   "recent_posts": 21
   },
   {
    "topic": "Interviews",
@@ -91,19 +96,14 @@
    "recent_posts": 20
   },
   {
-   "topic": "Portable Power and Batteries",
+   "topic": "Emergency Comms and ARES",
    "lift": 1.36,
-   "recent_posts": 19
+   "recent_posts": 15
   },
   {
    "topic": "CW/Morse",
    "lift": 1.32,
    "recent_posts": 50
-  },
-  {
-   "topic": "Emergency Comms and ARES",
-   "lift": 1.27,
-   "recent_posts": 14
   }
  ],
  "team": [
@@ -154,10 +154,6 @@
  ],
  "open_slots": [
   {
-   "date": "2026-12-17",
-   "kind": "youtube"
-  },
-  {
    "date": "2026-12-31",
    "kind": "youtube"
   },
@@ -175,6 +171,10 @@
   },
   {
    "date": "2027-01-21",
+   "kind": "youtube"
+  },
+  {
+   "date": "2027-01-28",
    "kind": "youtube"
   }
  ]
