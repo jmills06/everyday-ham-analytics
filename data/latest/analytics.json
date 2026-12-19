@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T05:00:42Z",
+  "fetched_at": "2026-12-19T17:00:41Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -13,8 +13,8 @@
     "likes": 858,
     "comments": 110,
     "shares": 122,
-    "subscribed_views": 6573,
-    "not_subscribed_views": 50095
+    "subscribed_views": 6571,
+    "not_subscribed_views": 50096
   },
   "daily": [
     {
@@ -385,11 +385,11 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 35824
+      "views": 35827
     },
     {
       "source": "YT_SEARCH",
-      "views": 13083
+      "views": 13085
     },
     {
       "source": "RELATED_VIDEO",
@@ -397,7 +397,7 @@
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 1478
+      "views": 1475
     },
     {
       "source": "EXT_URL",
@@ -409,7 +409,7 @@
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 455
+      "views": 454
     },
     {
       "source": "NOTIFICATION",
@@ -417,7 +417,7 @@
     },
     {
       "source": "SHORTS",
-      "views": 271
+      "views": 269
     },
     {
       "source": "PLAYLIST",
@@ -487,7 +487,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 372
+      "views": 373
     },
     {
       "term": "icom ic-7110",
@@ -593,7 +593,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 774
+      "views": 775
     },
     {
       "term": "wio tracker l1 pro",
@@ -633,7 +633,7 @@
     },
     {
       "term": "atas 120a antenna",
-      "views": 340
+      "views": 341
     },
     {
       "term": "icom",
@@ -661,7 +661,7 @@
     },
     {
       "term": "icom id-5200",
-      "views": 278
+      "views": 277
     },
     {
       "term": "icom x-026",
