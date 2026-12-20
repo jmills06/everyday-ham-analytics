@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T05:00:40Z",
+  "fetched_at": "2026-12-20T17:00:47Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -333,8 +333,8 @@
       "date": "2026-12-14",
       "views": 787,
       "watch_minutes": 1380,
-      "avg_view_duration_sec": 206,
-      "avg_view_pct": 22.2,
+      "avg_view_duration_sec": 205,
+      "avg_view_pct": 22.1,
       "subs_gained": 4,
       "subs_lost": 0,
       "likes": 17,
@@ -347,7 +347,7 @@
       "views": 821,
       "watch_minutes": 1719,
       "avg_view_duration_sec": 241,
-      "avg_view_pct": 24.3,
+      "avg_view_pct": 24.2,
       "subs_gained": 5,
       "subs_lost": 1,
       "likes": 9,
