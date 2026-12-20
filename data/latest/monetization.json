@@ -1,30 +1,23 @@
 {
-  "fetched_at": "2026-12-19T17:00:41Z",
+  "fetched_at": "2026-12-20T05:00:40Z",
   "window_days": 30,
   "totals": {
-    "revenue": 195.47,
-    "monetized_plays": 13660,
-    "rpm": 3.45,
-    "rpm_engaged": 7.4,
-    "daily_avg": 6.52,
-    "projected_monthly": 72.06,
+    "revenue": 282.0,
+    "monetized_plays": 18591,
+    "rpm": 4.04,
+    "rpm_engaged": 8.37,
+    "daily_avg": 9.4,
+    "projected_monthly": 444.9,
     "projection_basis_days": 7
   },
   "best_day": {
-    "date": "2026-11-20",
-    "revenue": 27.3,
-    "cpm": 12.01,
-    "playback_cpm": 24.41,
-    "monetized_plays": 1803
+    "date": "2026-12-17",
+    "revenue": 89.49,
+    "cpm": 10.54,
+    "playback_cpm": 27.25,
+    "monetized_plays": 5135
   },
   "daily": [
-    {
-      "date": "2026-11-19",
-      "revenue": 2.96,
-      "cpm": 14.4,
-      "playback_cpm": 22.73,
-      "monetized_plays": 204
-    },
     {
       "date": "2026-11-20",
       "revenue": 27.3,
@@ -213,71 +206,78 @@
       "cpm": 10.24,
       "playback_cpm": 18.05,
       "monetized_plays": 156
+    },
+    {
+      "date": "2026-12-17",
+      "revenue": 89.49,
+      "cpm": 10.54,
+      "playback_cpm": 27.25,
+      "monetized_plays": 5135
     }
   ],
   "ad_types": [
     {
       "type": "auctionTrueviewInstream",
-      "gross_revenue": 223.26
+      "gross_revenue": 321.37
     },
     {
       "type": "auctionInstream",
-      "gross_revenue": 32.97
+      "gross_revenue": 47.7
     },
     {
       "type": "auctionBumperInstream",
-      "gross_revenue": 29.25
+      "gross_revenue": 38.27
     },
     {
       "type": "auctionDisplay",
-      "gross_revenue": 26.2
+      "gross_revenue": 38.1
     },
     {
       "type": "reservedInstream",
-      "gross_revenue": 1.68
+      "gross_revenue": 2.83
     },
     {
       "type": "unknown",
-      "gross_revenue": 0.94
-    },
-    {
-      "type": "reservedBumperInstream",
-      "gross_revenue": 0.36
-    },
-    {
-      "type": "reservedInstreamSelect",
-      "gross_revenue": 0.35
+      "gross_revenue": 1.11
     },
     {
       "type": "reservedDisplay",
-      "gross_revenue": 0.34
+      "gross_revenue": 0.5
+    },
+    {
+      "type": "reservedBumperInstream",
+      "gross_revenue": 0.39
+    },
+    {
+      "type": "reservedInstreamSelect",
+      "gross_revenue": 0.36
     }
   ],
   "top_earning_videos": [
     {
+      "video_id": "YKIxAs_NAbo",
+      "revenue": 87.64,
+      "views": 13008
+    },
+    {
       "video_id": "ZDMf0apdTXw",
-      "revenue": 77.27,
-      "views": 18120
+      "revenue": 77.33,
+      "views": 18146
     },
     {
       "video_id": "-YIabHNhRkg",
-      "revenue": 26.16,
-      "views": 9300
+      "revenue": 26.27,
+      "views": 9383
     },
     {
       "video_id": "810NZu3qTNA",
-      "revenue": 12.48,
-      "views": 2179
+      "revenue": 12.53,
+      "views": 2199
     },
     {
       "video_id": "zPF5xul_Tyc",
-      "revenue": 11.95,
-      "views": 2525
-    },
-    {
-      "video_id": "JV4nTSKaWgY",
-      "revenue": 8.3,
-      "views": 1307
+      "revenue": 12.09,
+      "views": 2542
     }
   ]
 }
