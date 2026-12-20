@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T12:43:47Z",
+ "fetched_at": "2026-12-20T12:43:45Z",
  "brief_date": "2026-12-14",
  "ideas": [
   {
@@ -77,18 +77,18 @@
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.85,
-   "recent_posts": 108
-  },
-  {
-   "topic": "Interviews",
-   "lift": 1.58,
-   "recent_posts": 19
+   "lift": 1.86,
+   "recent_posts": 106
   },
   {
    "topic": "Portable Power and Batteries",
    "lift": 1.5,
    "recent_posts": 21
+  },
+  {
+   "topic": "Interviews",
+   "lift": 1.46,
+   "recent_posts": 19
   },
   {
    "topic": "Budget Radios",

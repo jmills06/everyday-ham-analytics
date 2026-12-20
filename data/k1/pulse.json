@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-19T12:43:47Z",
- "generated_at": "2026-12-19T12:43:47Z",
+ "fetched_at": "2026-12-20T12:43:45Z",
+ "generated_at": "2026-12-20T12:43:45Z",
  "base_2x": 0.207,
- "base_n": 1333,
+ "base_n": 1331,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
@@ -31,8 +31,8 @@
   {
    "topic": "Nets and Repeaters",
    "competitor_share": 0.034,
-   "competitor_2x": 0.41,
-   "competitor_n": 41,
+   "competitor_2x": 0.4,
+   "competitor_n": 42,
    "own_share": 0.028,
    "own_ratio": null
   },
@@ -55,8 +55,8 @@
   {
    "topic": "APRS",
    "competitor_share": 0.01,
-   "competitor_2x": 0.17,
-   "competitor_n": 35,
+   "competitor_2x": 0.15,
+   "competitor_n": 34,
    "own_share": 0.028,
    "own_ratio": null
   },
@@ -78,15 +78,15 @@
   },
   {
    "topic": "HF Radios",
-   "competitor_share": 0.098,
+   "competitor_share": 0.097,
    "competitor_2x": 0.28,
-   "competitor_n": 147,
+   "competitor_n": 146,
    "own_share": 0.125,
    "own_ratio": 3.08
   },
   {
    "topic": "VHF/UHF and Handhelds",
-   "competitor_share": 0.099,
+   "competitor_share": 0.1,
    "competitor_2x": 0.25,
    "competitor_n": 130,
    "own_share": 0.167,
@@ -102,7 +102,7 @@
   },
   {
    "topic": "Budget Radios",
-   "competitor_share": 0.078,
+   "competitor_share": 0.079,
    "competitor_2x": 0.26,
    "competitor_n": 98,
    "own_share": 0.028,
@@ -134,7 +134,7 @@
   },
   {
    "topic": "Station Setup and Coax",
-   "competitor_share": 0.057,
+   "competitor_share": 0.056,
    "competitor_2x": 0.22,
    "competitor_n": 64,
    "own_share": 0.014,
@@ -191,8 +191,8 @@
   {
    "topic": "Hamfests and Hamvention",
    "competitor_share": 0.074,
-   "competitor_2x": 0.17,
-   "competitor_n": 90,
+   "competitor_2x": 0.16,
+   "competitor_n": 91,
    "own_share": 0.208,
    "own_ratio": 1.51
   },
@@ -228,27 +228,27 @@
   },
   {
    "topic": "Budget Radios",
-   "lift": 1.81
+   "lift": 1.88
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 2.05
+   "lift": 2.07
   },
   {
    "topic": "Digital Modes",
-   "lift": 1.81
+   "lift": 1.93
   },
   {
    "topic": "Nets and Repeaters",
-   "lift": 2.21
-  },
-  {
-   "topic": "Logging and Software",
-   "lift": 1.25
+   "lift": 2.82
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "lift": 2.65
+   "lift": 2.18
+  },
+  {
+   "topic": "APRS",
+   "lift": 4.67
   }
  ]
 }
