@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T10:32:29Z",
+ "fetched_at": "2026-12-21T12:43:50Z",
  "brief_date": "2026-12-21",
  "ideas": [
   {
@@ -87,7 +87,7 @@
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.85,
+   "lift": 1.8,
    "recent_posts": 103
   },
   {
@@ -97,18 +97,13 @@
   },
   {
    "topic": "Interviews",
-   "lift": 1.38,
+   "lift": 1.31,
    "recent_posts": 17
   },
   {
    "topic": "Portable Power and Batteries",
-   "lift": 1.27,
-   "recent_posts": 18
-  },
-  {
-   "topic": "CW/Morse",
    "lift": 1.2,
-   "recent_posts": 46
+   "recent_posts": 18
   }
  ],
  "team": [
