@@ -43,6 +43,7 @@ Optional: YT_API_KEY, used only to resolve titles of suggested-by videos.
 
 import os
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -83,12 +84,31 @@ def get_access_token() -> str:
     return r.json()["access_token"]
 
 
+RETRY_STATUSES = {429, 500, 502, 503, 504}
+RETRY_DELAYS = (5, 15, 45)  # seconds between attempts on transient errors
+
+
 def query(token: str, **params) -> dict:
+    """Run one Analytics report, retrying transient server-side failures.
+
+    The Analytics API intermittently returns 5xx for valid requests (seen on
+    traffic-source-detail reports). Retry those with backoff so one flaky
+    response does not fail the whole run; anything still failing after the
+    last attempt (or any 4xx) raises as before.
+    """
     params.setdefault("ids", f"channel=={YT_CHANNEL_ID}")
-    r = requests.get(API, params=params,
-                     headers={"Authorization": f"Bearer {token}"}, timeout=TIMEOUT)
-    r.raise_for_status()
-    return r.json()
+    for attempt, delay in enumerate((*RETRY_DELAYS, None), start=1):
+        r = requests.get(API, params=params,
+                         headers={"Authorization": f"Bearer {token}"},
+                         timeout=TIMEOUT)
+        if r.status_code in RETRY_STATUSES and delay is not None:
+            print(f"WARN: Analytics API {r.status_code} on "
+                  f"{params.get('dimensions', '?')} (attempt {attempt}); "
+                  f"retrying in {delay}s", file=sys.stderr)
+            time.sleep(delay)
+            continue
+        r.raise_for_status()
+        return r.json()
 
 
 def rows_as_dicts(resp: dict) -> list[dict]:
