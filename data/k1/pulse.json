@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-20T12:43:45Z",
- "generated_at": "2026-12-20T12:43:45Z",
+ "fetched_at": "2026-12-21T10:32:29Z",
+ "generated_at": "2026-12-21T10:30:51Z",
  "base_2x": 0.207,
  "base_n": 1331,
  "topics": [
@@ -30,7 +30,7 @@
   },
   {
    "topic": "Nets and Repeaters",
-   "competitor_share": 0.034,
+   "competitor_share": 0.035,
    "competitor_2x": 0.4,
    "competitor_n": 42,
    "own_share": 0.028,
@@ -38,7 +38,7 @@
   },
   {
    "topic": "Emergency Comms and ARES",
-   "competitor_share": 0.041,
+   "competitor_share": 0.042,
    "competitor_2x": 0.26,
    "competitor_n": 54,
    "own_share": 0.014,
@@ -118,7 +118,7 @@
   },
   {
    "topic": "Antennas",
-   "competitor_share": 0.162,
+   "competitor_share": 0.163,
    "competitor_2x": 0.19,
    "competitor_n": 217,
    "own_share": 0.139,
@@ -224,31 +224,35 @@
  "competitor_rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.5
+   "lift": 1.57
   },
   {
    "topic": "Budget Radios",
-   "lift": 1.88
+   "lift": 1.98
+  },
+  {
+   "topic": "Portable Power and Batteries",
+   "lift": 1.27
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 2.07
-  },
-  {
-   "topic": "Digital Modes",
-   "lift": 1.93
+   "lift": 2.12
   },
   {
    "topic": "Nets and Repeaters",
-   "lift": 2.82
+   "lift": 2.78
+  },
+  {
+   "topic": "Digital Modes",
+   "lift": 1.97
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "lift": 2.18
+   "lift": 2.27
   },
   {
    "topic": "APRS",
-   "lift": 4.67
+   "lift": 4.89
   }
  ]
 }

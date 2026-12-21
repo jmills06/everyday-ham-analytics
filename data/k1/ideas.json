@@ -1,99 +1,114 @@
 {
- "fetched_at": "2026-12-20T12:43:45Z",
- "brief_date": "2026-12-14",
+ "fetched_at": "2026-12-21T10:32:29Z",
+ "brief_date": "2026-12-21",
  "ideas": [
   {
    "rank": 1,
-   "title": "Icom Filed a New Amateur Transceiver With the FCC: What Filing AFJ455900 Can and Cannot Tell Us",
-   "format": "youtube",
-   "topics": [
-    "New Radio Announcements",
-    "Ham Radio News and FCC",
-    "HF Radios"
-   ],
-   "why_now": "Icom filed a new device labeled Amateur Transceiver on 2026-11-06. Our own FCC filing breakdown was one of our strongest edited videos, and new radio news is our best topic by a wide margin.",
-   "angle": "For the OPEN 2026-12-17 YouTube slot. This is a fast, screen-share turnaround: walk through the public filing, show what is visible and what is confidential, and compare it with how the IC-7110 filing played out before its reveal. This is different from the earlier pitch on the UHF digital transceiver filings because this filing carries the amateur label. Be clear that a filing is not a product yet. Pull a Short from the best on-screen moment."
-  },
-  {
-   "rank": 2,
-   "title": "Updating Radio Firmware Safely: Xiegu G7250, Baofeng DM-32UV and 3 Rules Before You Flash",
+   "title": "Custom Firmware for the Yaesu FTX-1 and Icom IC-705: FT8 With No Laptop, SWR Sweeps and Transverter Support",
    "format": "youtube",
    "topics": [
     "HF Radios",
-    "VHF/UHF and Handhelds",
+    "Digital Modes",
     "Logging and Software"
    ],
-   "why_now": "A remote code execution flaw in a popular budget digital handheld is drawing discussion, hams are polling each other about whether they keep firmware current, and lots of new radios get unboxed over the holidays.",
-   "angle": "For the OPEN 2026-12-31 YouTube slot, which lands right after gift-opening week. Show the update process on the G7250, explain in plain terms why a firmware flaw on a handheld matters, and lay out simple rules: back up your settings, use the official source, and know what band limits a firmware change can add or remove. This is a different angle from the earlier P25 firmware Short because it centers on security and safe habits."
+   "why_now": "Hams are passing around custom firmware for two popular rigs that adds on-radio FT8, SWR sweeps and transverter support, and our own FT-891 firmware video showed this audience wants these stories.",
+   "angle": "Fits the OPEN 2026-12-31 YouTube slot. New angle versus our FT-891 hack and the already-pitched firmware safety piece (G7250 and DM-32UV): different radios, a hands-on look at what each added feature actually does on the bench and on the air, and the honest risks of flashing a current-production radio. Plain title with two brand names, no question mark."
   },
   {
    "rank": 3,
-   "title": "New Ham Winter: The $45 License Fee, FCC Filing Delays and Your First Voice QSO",
-   "format": "podcast",
+   "title": "JTTY in WSJT-X 3.2: Setup and First Contacts on the Yaesu FTX-1",
+   "format": "youtube",
    "topics": [
-    "Getting Licensed and New Hams",
-    "Ham Radio News and FCC"
+    "Digital Modes",
+    "Logging and Software",
+    "HF Radios"
    ],
-   "why_now": "The FCC application fee is going from $35 to $45, license processing is delayed by FCC batch filing problems, and people are posting that they are studying over the holidays for January exams.",
-   "angle": "For the OPEN 2027-01-07 podcast slot (record 2027-01-05). Segment one covers the fee change and what the filing delays mean if you passed an exam and are still waiting on a callsign. Segment two answers a real question from the community: what to avoid when buying someone their first radio. Segment three is the listener's idea: two takes of the same short practice exchange, first asking for everything again after missing one letter, then asking only for the missing piece and reading back what was heard. Use a clearly fictional practice callsign. This is new versus the fee Short pitch because it is a full new-ham episode built around on-air skill."
+   "why_now": "WSJT-X 3.2 added JTTY, a RTTY-like mode, and it came up in our World Radio League episode. A real setup and on-air test is the natural follow-up.",
+   "angle": "Fits the OPEN 2027-01-14 YouTube slot. James's host idea, ranked because Digital Modes and Logging and Software both beat the base rate. New angle versus the already-pitched 60-second JTTY and SSTV Short: a full walkthrough (install, audio levels, first exchanges) on a radio our viewers own, then cut a Short from the decode moment."
   },
   {
    "rank": 4,
-   "title": "No Internet, No Cell: Our Repeater and Net Plan With the Icom ID-5200 and a Handheld",
+   "title": "GMRS or a Technician License: What Each One Lets You Do With a Handheld",
    "format": "youtube",
    "topics": [
-    "Nets and Repeaters",
-    "Emergency Comms and ARES",
+    "Getting Licensed and New Hams",
     "VHF/UHF and Handhelds"
    ],
-   "why_now": "A competitor's video about staying connected when the internet fails broke out, and worry about internet reliability is showing up in community posts. Nets and repeaters are a strong competitor topic we barely cover.",
-   "angle": "For the OPEN 2027-01-14 YouTube slot. Build a simple Michigan plan: which local repeaters and nets to know, programming them into the ID-5200 and a handheld, checking into a real club net on camera, and what to do if the repeater is down (simplex). This is different from the earlier Meshtastic or repeater starter pitch because it focuses on net check-ins and an outage plan, not on getting started."
+   "why_now": "GMRS is having a moment with a competitor's breakout video and a run of off-road and off-grid GMRS episodes, and an FCC citation this week shows what goes wrong when a handheld is used outside the rules.",
+   "angle": "Fits the OPEN 2027-01-21 YouTube slot. Friendly, non-elitist side-by-side: what GMRS gets your family, what a Technician license adds (repeaters, digital modes, APRS, HF privileges), how the two can coexist, and why programming a handheld onto emergency services frequencies gets people cited. Ends with a clear path to getting licensed."
   },
   {
    "rank": 5,
-   "title": "What We Hope to See at Hamcation 2027: Icom, Yaesu, Xiegu and the FCC Filings to Watch",
+   "title": "RTL-SDR on an Android Phone: Hunting Weather Balloons With SondeHunter",
+   "format": "youtube",
+   "topics": [
+    "SDR and Scanning",
+    "Portable Power and Batteries"
+   ],
+   "why_now": "A new Android app turns a cheap RTL-SDR and a phone into a radiosonde tracker, and SDR is drawing big attention this week with a new RTL-SDR alternative on the front page of a major tech forum.",
+   "angle": "Fits the OPEN 2027-01-28 YouTube slot. A winter outdoor adventure for Michigan: plug an RTL-SDR into a phone, track a weather balloon on the map, and try to find where it lands. Low-cost entry point for new and curious hams, with a quick look at multi-VFO scanning on the same tablet."
+  },
+  {
+   "rank": 6,
+   "title": "20 Years Without a Morse Code Test: What Changed and Why New Hams Pick CW Anyway",
    "format": "podcast",
    "topics": [
-    "Hamfests and Hamvention",
-    "New Radio Announcements",
+    "CW/Morse",
+    "Getting Licensed and New Hams",
     "Ham Radio News and FCC"
    ],
-   "why_now": "Winter hamfest season is the next big moment for radio reveals. Our Hamcation coverage last year was a top performer, and fresh FCC filings give us concrete things to watch for.",
-   "angle": "For the OPEN 2027-02-04 podcast slot (record 2027-02-02). This is a show-floor wish list and plan: which filed devices might appear, what we will ask vendors, and what we hope to put our hands on. It is new versus the predictions episode because it is tied to specific filings since then and to a concrete event plan. Confirm Hamcation dates before recording."
+   "why_now": "The end of US Morse code testing took effect February 23, 2007, so the 20th anniversary lands weeks after this episode, while new rookie CW operators are showing up on the air.",
+   "angle": "Record 2027-02-02 for the OPEN 2027-02-04 podcast slot. Exception noted: CW has a modest competitor breakout rate, but our own CW episode was one of our best and the anniversary is a firm hook. Hosts share where they stood, listener stories (dusting off a dad's key, slow CQs picked up by the Reverse Beacon Network), and practical tips from the Rookie Roundup. New angle versus our 'Learning CW in 2026': history and community, not study methods."
   },
   {
    "rank": 7,
-   "title": "Working DX From Michigan in Winter: FT8 on 17 Meters With the Yaesu FTDX101MP",
+   "title": "NanoVNA-H4 Dipstick Firmware: Checking Our Field Antennas Beyond a Low SWR",
    "format": "youtube",
    "topics": [
-    "DX and DXpeditions",
-    "HF Radios",
-    "Digital Modes"
+    "Antennas",
+    "Logging and Software"
    ],
-   "why_now": "Hams are posting about working rare countries on 17 meters with modest antennas, DX discussion is high, and we have not covered DX at all this year.",
-   "angle": "For the OPEN 2027-01-21 YouTube slot. We would chase new countries on FT8 from Michigan using the FTDX101MP and a simple wire antenna, show how to read the band, and track a count of entities worked. This is an exception to our usual rules: DX competitor breakouts are slightly below the base rate. We think it is worth trying because community discussion is strong, we have no DX coverage, and the strong HF Radios topic carries the title."
+   "why_now": "New Dipstick firmware for the NanoVNA-H and H4 simplifies antenna tuning, and a competitor's video arguing that a perfect SWR is not a good antenna just broke out.",
+   "angle": "Fits the OPEN 2027-02-11 YouTube slot. Flash Dipstick, then test the antennas we already own (Radioddity HF-010, the homebrew Fusion 360 antenna) and explain in plain language what the screen tells you that an SWR number does not. Antennas is a middling topic for us, so the title leans on the brand name, which our data says lifts results."
+  },
+  {
+   "rank": 8,
+   "title": "Retevis Filed Two New Radios With the FCC: What We Can and Cannot Tell #shorts",
+   "format": "short",
+   "topics": [
+    "New Radio Announcements",
+    "Budget Radios",
+    "Ham Radio News and FCC"
+   ],
+   "why_now": "Two fresh Retevis filings (a transmitter on December 14 and a two way radio on November 23) are the kind of early signal our audience loves, with the honest caveat that a filing is not a product yet.",
+   "angle": "Short to post the week of the 2026-12-31 YouTube slot as a companion piece. Show the filing pages, point out what the documents reveal, and say plainly what is unknown. Different maker from the already-pitched Icom filing pieces."
   }
  ],
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.86,
-   "recent_posts": 106
-  },
-  {
-   "topic": "Portable Power and Batteries",
-   "lift": 1.5,
-   "recent_posts": 21
-  },
-  {
-   "topic": "Interviews",
-   "lift": 1.46,
-   "recent_posts": 19
+   "lift": 1.85,
+   "recent_posts": 103
   },
   {
    "topic": "Budget Radios",
    "lift": 1.43,
-   "recent_posts": 20
+   "recent_posts": 19
+  },
+  {
+   "topic": "Interviews",
+   "lift": 1.38,
+   "recent_posts": 17
+  },
+  {
+   "topic": "Portable Power and Batteries",
+   "lift": 1.27,
+   "recent_posts": 18
+  },
+  {
+   "topic": "CW/Morse",
+   "lift": 1.2,
+   "recent_posts": 46
   }
  ],
  "team": [
