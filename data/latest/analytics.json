@@ -1,35 +1,22 @@
 {
-  "fetched_at": "2026-12-20T17:00:47Z",
+  "fetched_at": "2026-12-21T14:35:56Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
-    "views": 69720,
-    "engaged_views": 33675,
-    "watch_hours": 3612.4,
-    "avg_view_pct": 25.6,
-    "subs_gained": 407,
-    "subs_lost": 17,
-    "subs_net": 390,
-    "likes": 1197,
-    "comments": 143,
-    "shares": 337,
-    "subscribed_views": 7761,
-    "not_subscribed_views": 61959
+    "views": 70477,
+    "engaged_views": 33642,
+    "watch_hours": 3803.7,
+    "avg_view_pct": 23.2,
+    "subs_gained": 426,
+    "subs_lost": 19,
+    "subs_net": 407,
+    "likes": 1155,
+    "comments": 132,
+    "shares": 381,
+    "subscribed_views": 7091,
+    "not_subscribed_views": 63340
   },
   "daily": [
-    {
-      "date": "2026-11-20",
-      "views": 6132,
-      "watch_minutes": 19022,
-      "avg_view_duration_sec": 281,
-      "avg_view_pct": 39.6,
-      "subs_gained": 37,
-      "subs_lost": 2,
-      "likes": 164,
-      "comments": 20,
-      "shares": 31,
-      "engaged_views": 3374
-    },
     {
       "date": "2026-11-21",
       "views": 6021,
@@ -358,7 +345,7 @@
     {
       "date": "2026-12-16",
       "views": 699,
-      "watch_minutes": 1093,
+      "watch_minutes": 1094,
       "avg_view_duration_sec": 199,
       "avg_view_pct": 19.8,
       "subs_gained": 5,
@@ -380,60 +367,73 @@
       "comments": 37,
       "shares": 217,
       "engaged_views": 7632
+    },
+    {
+      "date": "2026-12-18",
+      "views": 6889,
+      "watch_minutes": 30493,
+      "avg_view_duration_sec": 505,
+      "avg_view_pct": 13.7,
+      "subs_gained": 56,
+      "subs_lost": 4,
+      "likes": 122,
+      "comments": 9,
+      "shares": 75,
+      "engaged_views": 3341
     }
   ],
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 44851
+      "views": 44656
     },
     {
       "source": "YT_SEARCH",
-      "views": 13512
+      "views": 13497
     },
     {
       "source": "RELATED_VIDEO",
-      "views": 4604
+      "views": 5005
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 2433
+      "views": 2621
     },
     {
       "source": "EXT_URL",
-      "views": 1899
+      "views": 2236
     },
     {
       "source": "YT_CHANNEL",
-      "views": 957
+      "views": 946
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 572
+      "views": 616
     },
     {
       "source": "NOTIFICATION",
-      "views": 376
+      "views": 320
     },
     {
       "source": "SHORTS",
-      "views": 283
+      "views": 288
     },
     {
       "source": "PLAYLIST",
-      "views": 169
+      "views": 178
     },
     {
       "source": "END_SCREEN",
-      "views": 31
+      "views": 35
     },
     {
       "source": "HASHTAGS",
-      "views": 27
+      "views": 28
     },
     {
       "source": "SHORTS_CONTENT_LINKS",
-      "views": 5
+      "views": 4
     },
     {
       "source": "ANNOTATION",
@@ -442,76 +442,76 @@
   ],
   "top_videos": [
     {
-      "video_id": "ZDMf0apdTXw",
-      "views": 18146,
-      "watch_hours": 903.2,
-      "likes": 211
+      "video_id": "YKIxAs_NAbo",
+      "views": 19098,
+      "watch_hours": 1869.5,
+      "likes": 455
     },
     {
-      "video_id": "YKIxAs_NAbo",
-      "views": 13008,
-      "watch_hours": 1393.9,
-      "likes": 349
+      "video_id": "ZDMf0apdTXw",
+      "views": 14876,
+      "watch_hours": 665.3,
+      "likes": 141
     },
     {
       "video_id": "-YIabHNhRkg",
-      "views": 9383,
-      "watch_hours": 181.7,
-      "likes": 207
+      "views": 7392,
+      "watch_hours": 132.6,
+      "likes": 122
     },
     {
       "video_id": "nyqE_aN9RJI",
-      "views": 2581,
-      "watch_hours": 47.1,
+      "views": 2606,
+      "watch_hours": 47.4,
       "likes": 66
     },
     {
       "video_id": "zPF5xul_Tyc",
-      "views": 2542,
-      "watch_hours": 162.0,
+      "views": 2565,
+      "watch_hours": 163.1,
       "likes": 59
     }
   ],
   "search_terms": [
     {
       "term": "ham radio",
-      "views": 1022
+      "views": 959
     },
     {
       "term": "icom 7110",
-      "views": 559
+      "views": 524
     },
     {
       "term": "amateur radio",
-      "views": 520
+      "views": 503
     },
     {
       "term": "ic-7110",
-      "views": 376
+      "views": 339
     },
     {
       "term": "icom ic-7110",
-      "views": 244
+      "views": 232
     },
     {
       "term": "xiegu g7250",
-      "views": 217
+      "views": 216
     },
     {
       "term": "g7250",
-      "views": 137
-    },
-    {
-      "term": "ic 7110",
-      "views": 110
+      "views": 132
     },
     {
       "term": "icom ic 7110",
-      "views": 106
+      "views": 100
     },
     {
-      "term": "ham radio black friday",
-      "views": 95
+      "term": "ic 7110",
+      "views": 98
+    },
+    {
+      "term": "ic7110",
+      "views": 97
     }
   ],
   "suggested_by": [
@@ -523,12 +523,17 @@
     {
       "video_id": "JV4nTSKaWgY",
       "title": "Xiegu G7250 Deep Dive: Release Firmware Menus and Settings on Day 1",
-      "views": 58
+      "views": 59
+    },
+    {
+      "video_id": "s-k50JE61bU",
+      "title": "Yaesu FT891 Firmware",
+      "views": 43
     },
     {
       "video_id": "-YIabHNhRkg",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
-      "views": 56
+      "views": 39
     },
     {
       "video_id": "fTSiP_gC_Iw",
@@ -541,14 +546,14 @@
       "views": 35
     },
     {
-      "video_id": "USOGxak2ABs",
-      "title": "Don't Miss These Off Grid Comms Deals",
+      "video_id": "YOi7piAZR8Q",
+      "title": "The Surprising EFHW Antenna Up High and Horizontal",
       "views": 33
     },
     {
-      "video_id": "s-k50JE61bU",
-      "title": "Yaesu FT891 Firmware",
-      "views": 33
+      "video_id": "5cofOHOZX6s",
+      "title": "The Dark Side of Ham Radio: What Really Happened on 14.300 MHz",
+      "views": 32
     },
     {
       "video_id": "bdy9Dgqr4Uw",
@@ -556,28 +561,23 @@
       "views": 31
     },
     {
-      "video_id": "ZDMf0apdTXw",
-      "title": "9 Black Friday Ham Radio Deals: Yaesu FTX-1 Optima, FTDX10, Xiegu G90 and More",
-      "views": 30
-    },
-    {
-      "video_id": "9_N8MkmVnZc",
-      "title": "NEW ICOM IC-7110 – First Look & Hands-On Test | Multiband Transceiver | BCI Communications",
+      "video_id": "iOfb5FIO8y0",
+      "title": "The 10 BEST Ham Radio Products of 2026",
       "views": 29
     }
   ],
   "search_terms_365": [
     {
       "term": "ham radio",
-      "views": 2095
+      "views": 2152
     },
     {
       "term": "icom 7110",
-      "views": 1087
+      "views": 1098
     },
     {
       "term": "meshtastic",
-      "views": 1029
+      "views": 1027
     },
     {
       "term": "hamvention 2026",
@@ -585,47 +585,51 @@
     },
     {
       "term": "xiegu g7250",
-      "views": 855
+      "views": 860
     },
     {
       "term": "amateur radio",
-      "views": 791
+      "views": 803
     },
     {
       "term": "ic-7110",
-      "views": 779
+      "views": 787
     },
     {
       "term": "wio tracker l1 pro",
-      "views": 768
+      "views": 766
     },
     {
       "term": "kenwood tm-d750a",
-      "views": 533
+      "views": 535
     },
     {
       "term": "icom ic-7110",
-      "views": 504
+      "views": 513
     },
     {
       "term": "ftdx101mp",
-      "views": 468
+      "views": 467
     },
     {
       "term": "meshtastic solar node",
-      "views": 422
+      "views": 423
     },
     {
       "term": "dayton hamvention 2026",
       "views": 394
     },
     {
+      "term": "dx commander",
+      "views": 355
+    },
+    {
       "term": "g7250",
       "views": 353
     },
     {
-      "term": "dx commander",
-      "views": 350
+      "term": "icom",
+      "views": 345
     },
     {
       "term": "icom x026",
@@ -633,11 +637,7 @@
     },
     {
       "term": "atas 120a antenna",
-      "views": 342
-    },
-    {
-      "term": "icom",
-      "views": 341
+      "views": 343
     },
     {
       "term": "hamcation 2026",
@@ -649,11 +649,11 @@
     },
     {
       "term": "pota",
-      "views": 307
+      "views": 309
     },
     {
       "term": "id-5200",
-      "views": 301
+      "views": 304
     },
     {
       "term": "hamvention",
@@ -671,83 +671,103 @@
   "geography_30": [
     {
       "country": "US",
-      "views": 47279,
-      "watch_hours": 2806.2
+      "views": 45906,
+      "watch_hours": 2859.7
     },
     {
       "country": "GB",
-      "views": 3047,
-      "watch_hours": 137.7
+      "views": 3189,
+      "watch_hours": 155.6
     },
     {
       "country": "CA",
-      "views": 1789,
-      "watch_hours": 101.5
+      "views": 1856,
+      "watch_hours": 115.9
     },
     {
       "country": "DE",
-      "views": 1434,
-      "watch_hours": 46.1
+      "views": 1657,
+      "watch_hours": 58.3
     },
     {
       "country": "AU",
-      "views": 632,
-      "watch_hours": 44.8
+      "views": 729,
+      "watch_hours": 58.5
     },
     {
       "country": "PL",
-      "views": 614,
-      "watch_hours": 22.0
+      "views": 721,
+      "watch_hours": 27.5
     },
     {
       "country": "ES",
-      "views": 466,
-      "watch_hours": 21.8
-    },
-    {
-      "country": "NL",
-      "views": 453,
-      "watch_hours": 18.4
-    },
-    {
-      "country": "FR",
-      "views": 407,
-      "watch_hours": 9.4
+      "views": 547,
+      "watch_hours": 26.0
     },
     {
       "country": "JP",
-      "views": 384,
-      "watch_hours": 18.0
+      "views": 532,
+      "watch_hours": 23.1
+    },
+    {
+      "country": "NL",
+      "views": 522,
+      "watch_hours": 22.2
+    },
+    {
+      "country": "FR",
+      "views": 484,
+      "watch_hours": 11.7
     },
     {
       "country": "IT",
-      "views": 381,
-      "watch_hours": 14.6
+      "views": 475,
+      "watch_hours": 17.4
     },
     {
       "country": "BR",
-      "views": 256,
-      "watch_hours": 12.4
-    },
-    {
-      "country": "SE",
-      "views": 166,
-      "watch_hours": 9.3
+      "views": 338,
+      "watch_hours": 13.8
     },
     {
       "country": "RU",
-      "views": 160,
-      "watch_hours": 4.7
+      "views": 216,
+      "watch_hours": 5.9
+    },
+    {
+      "country": "SE",
+      "views": 201,
+      "watch_hours": 9.7
+    },
+    {
+      "country": "IN",
+      "views": 164,
+      "watch_hours": 5.8
     },
     {
       "country": "NO",
-      "views": 123,
-      "watch_hours": 8.2
+      "views": 163,
+      "watch_hours": 9.7
     },
     {
       "country": "CH",
-      "views": 104,
-      "watch_hours": 5.5
+      "views": 153,
+      "watch_hours": 7.5
+    },
+    {
+      "country": "AR",
+      "views": 124,
+      "watch_hours": 8.2
+    },
+    {
+      "country": "PT",
+      "views": 122,
+      "watch_hours": 9.0
+    },
+    {
+      "country": "RO",
+      "views": 110,
+      "watch_hours": 5.4
     },
     {
       "country": "BE",
@@ -755,146 +775,126 @@
       "watch_hours": 4.5
     },
     {
-      "country": "IN",
-      "views": 91,
-      "watch_hours": 3.3
-    },
-    {
-      "country": "RO",
-      "views": 91,
-      "watch_hours": 5.2
-    },
-    {
-      "country": "AR",
-      "views": 78,
-      "watch_hours": 6.4
-    },
-    {
-      "country": "PT",
-      "views": 76,
-      "watch_hours": 6.1
-    },
-    {
-      "country": "AT",
-      "views": 68,
-      "watch_hours": 3.1
-    },
-    {
-      "country": "FI",
-      "views": 67,
-      "watch_hours": 2.6
+      "country": "CZ",
+      "views": 90,
+      "watch_hours": 2.1
     },
     {
       "country": "PR",
-      "views": 65,
-      "watch_hours": 5.5
+      "views": 90,
+      "watch_hours": 6.8
     },
     {
       "country": "UA",
-      "views": 62,
-      "watch_hours": 4.5
+      "views": 90,
+      "watch_hours": 5.2
+    },
+    {
+      "country": "PH",
+      "views": 89,
+      "watch_hours": 9.6
     }
   ],
   "geography_365": [
     {
       "country": "US",
-      "views": 186913
+      "views": 190470
     },
     {
       "country": "GB",
-      "views": 11375
+      "views": 11700
     },
     {
       "country": "DE",
-      "views": 7312
+      "views": 7610
     },
     {
       "country": "CA",
-      "views": 6843
+      "views": 7055
     },
     {
       "country": "JP",
-      "views": 5026
+      "views": 5205
     },
     {
       "country": "AU",
-      "views": 2709
+      "views": 2885
     },
     {
       "country": "NL",
-      "views": 2387
+      "views": 2490
     },
     {
       "country": "PL",
-      "views": 2258
+      "views": 2392
     },
     {
       "country": "ES",
-      "views": 1976
+      "views": 2080
     },
     {
       "country": "IT",
-      "views": 1814
+      "views": 1923
     },
     {
       "country": "FR",
-      "views": 1701
+      "views": 1803
     },
     {
       "country": "RU",
-      "views": 890
+      "views": 970
     },
     {
       "country": "BR",
-      "views": 782
+      "views": 864
     },
     {
       "country": "SE",
-      "views": 765
+      "views": 800
+    },
+    {
+      "country": "CH",
+      "views": 528
     },
     {
       "country": "BE",
       "views": 516
     },
     {
-      "country": "CH",
-      "views": 479
+      "country": "NO",
+      "views": 462
     },
     {
-      "country": "NO",
-      "views": 422
+      "country": "IN",
+      "views": 378
+    },
+    {
+      "country": "FI",
+      "views": 331
     },
     {
       "country": "KR",
       "views": 319
     },
     {
-      "country": "FI",
-      "views": 310
-    },
-    {
-      "country": "IN",
-      "views": 305
-    },
-    {
       "country": "AR",
-      "views": 266
+      "views": 312
+    },
+    {
+      "country": "GR",
+      "views": 254
+    },
+    {
+      "country": "RO",
+      "views": 248
     },
     {
       "country": "AT",
       "views": 243
     },
     {
-      "country": "GR",
-      "views": 229
-    },
-    {
-      "country": "RO",
-      "views": 213
-    },
-    {
-      "country": "PR",
-      "views": 207
+      "country": "PT",
+      "views": 233
     }
   ],
   "demographics_365": [
@@ -926,7 +926,7 @@
     {
       "age_group": "age13-17",
       "gender": "male",
-      "viewer_pct": 0.3
+      "viewer_pct": 0.4
     },
     {
       "age_group": "age18-24",
@@ -936,7 +936,7 @@
     {
       "age_group": "age25-34",
       "gender": "male",
-      "viewer_pct": 4.1
+      "viewer_pct": 4.0
     },
     {
       "age_group": "age35-44",
@@ -946,7 +946,7 @@
     {
       "age_group": "age45-54",
       "gender": "male",
-      "viewer_pct": 19.5
+      "viewer_pct": 19.7
     },
     {
       "age_group": "age55-64",
@@ -956,7 +956,7 @@
     {
       "age_group": "age65-",
       "gender": "male",
-      "viewer_pct": 34.6
+      "viewer_pct": 34.4
     }
   ]
 }
