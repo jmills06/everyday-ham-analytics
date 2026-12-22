@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-21T12:43:50Z",
+ "fetched_at": "2026-12-22T12:42:49Z",
  "brief_date": "2026-12-21",
  "ideas": [
   {
@@ -87,13 +87,18 @@
  "rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.8,
-   "recent_posts": 103
+   "lift": 1.73,
+   "recent_posts": 102
   },
   {
    "topic": "Budget Radios",
    "lift": 1.43,
-   "recent_posts": 19
+   "recent_posts": 20
+  },
+  {
+   "topic": "QSL Cards",
+   "lift": 1.38,
+   "recent_posts": 11
   },
   {
    "topic": "Interviews",
@@ -102,8 +107,8 @@
   },
   {
    "topic": "Portable Power and Batteries",
-   "lift": 1.2,
-   "recent_posts": 18
+   "lift": 1.27,
+   "recent_posts": 19
   }
  ],
  "team": [
