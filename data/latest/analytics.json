@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T05:00:44Z",
+  "fetched_at": "2026-12-22T17:00:51Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -13,8 +13,8 @@
     "likes": 1119,
     "comments": 123,
     "shares": 383,
-    "subscribed_views": 6764,
-    "not_subscribed_views": 61444
+    "subscribed_views": 6757,
+    "not_subscribed_views": 61429
   },
   "daily": [
     {
@@ -385,23 +385,23 @@
   "traffic_sources": [
     {
       "source": "SUBSCRIBER",
-      "views": 42646
+      "views": 42634
     },
     {
       "source": "YT_SEARCH",
-      "views": 12967
+      "views": 12970
     },
     {
       "source": "RELATED_VIDEO",
-      "views": 5107
+      "views": 5106
     },
     {
       "source": "NO_LINK_OTHER",
-      "views": 2653
+      "views": 2646
     },
     {
       "source": "EXT_URL",
-      "views": 2426
+      "views": 2425
     },
     {
       "source": "YT_CHANNEL",
@@ -409,7 +409,7 @@
     },
     {
       "source": "YT_OTHER_PAGE",
-      "views": 623
+      "views": 618
     },
     {
       "source": "SHORTS",
@@ -417,11 +417,11 @@
     },
     {
       "source": "NOTIFICATION",
-      "views": 296
+      "views": 298
     },
     {
       "source": "PLAYLIST",
-      "views": 175
+      "views": 174
     },
     {
       "source": "END_SCREEN",
@@ -556,13 +556,13 @@
       "views": 34
     },
     {
-      "video_id": "YOi7piAZR8Q",
-      "title": "The Surprising EFHW Antenna Up High and Horizontal",
-      "views": 33
-    },
-    {
       "video_id": "-YIabHNhRkg",
       "title": "Icom IC-7110 US PRICE REVEALED: We Were (SO) Wrong...",
+      "views": 32
+    },
+    {
+      "video_id": "YOi7piAZR8Q",
+      "title": "The Surprising EFHW Antenna Up High and Horizontal",
       "views": 32
     }
   ],
@@ -613,7 +613,7 @@
     },
     {
       "term": "meshtastic solar node",
-      "views": 414
+      "views": 413
     },
     {
       "term": "dayton hamvention 2026",
