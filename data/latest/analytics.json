@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T05:00:50Z",
+  "fetched_at": "2026-12-23T17:00:49Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -346,7 +346,7 @@
       "date": "2026-12-18",
       "views": 6867,
       "watch_minutes": 30262,
-      "avg_view_duration_sec": 505,
+      "avg_view_duration_sec": 502,
       "avg_view_pct": 13.7,
       "subs_gained": 56,
       "subs_lost": 4,
@@ -487,7 +487,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 301
+      "views": 303
     },
     {
       "term": "xiegu g7250",
@@ -593,7 +593,7 @@
     },
     {
       "term": "ic-7110",
-      "views": 803
+      "views": 805
     },
     {
       "term": "wio tracker l1 pro",
