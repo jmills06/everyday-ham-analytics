@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-24T17:00:50Z",
+  "fetched_at": "2026-12-25T05:00:45Z",
   "window_days": 30,
   "totals": {
-    "revenue": 258.64,
-    "monetized_plays": 16240,
-    "rpm": 4.26,
-    "rpm_engaged": 8.92,
-    "daily_avg": 8.62,
-    "projected_monthly": 703.38,
+    "revenue": 254.65,
+    "monetized_plays": 15834,
+    "rpm": 4.28,
+    "rpm_engaged": 8.96,
+    "daily_avg": 8.49,
+    "projected_monthly": 717.3,
     "projection_basis_days": 7
   },
   "best_day": {
@@ -18,13 +18,6 @@
     "monetized_plays": 5160
   },
   "daily": [
-    {
-      "date": "2026-11-24",
-      "revenue": 9.24,
-      "cpm": 11.54,
-      "playback_cpm": 21.48,
-      "monetized_plays": 720
-    },
     {
       "date": "2026-11-25",
       "revenue": 6.61,
@@ -211,26 +204,33 @@
       "date": "2026-12-21",
       "revenue": 4.56,
       "cpm": 8.72,
-      "playback_cpm": 18.42,
-      "monetized_plays": 375
+      "playback_cpm": 18.38,
+      "monetized_plays": 376
+    },
+    {
+      "date": "2026-12-22",
+      "revenue": 5.25,
+      "cpm": 10.21,
+      "playback_cpm": 24.34,
+      "monetized_plays": 313
     }
   ],
   "ad_types": [
     {
       "type": "auctionTrueviewInstream",
-      "gross_revenue": 296.31
+      "gross_revenue": 290.73
     },
     {
       "type": "auctionInstream",
-      "gross_revenue": 39.09
+      "gross_revenue": 38.45
     },
     {
       "type": "auctionDisplay",
-      "gross_revenue": 36.37
+      "gross_revenue": 35.55
     },
     {
       "type": "auctionBumperInstream",
-      "gross_revenue": 29.34
+      "gross_revenue": 28.57
     },
     {
       "type": "reservedInstream",
@@ -238,11 +238,11 @@
     },
     {
       "type": "unknown",
-      "gross_revenue": 1.09
+      "gross_revenue": 1.08
     },
     {
       "type": "reservedDisplay",
-      "gross_revenue": 0.51
+      "gross_revenue": 0.45
     },
     {
       "type": "reservedInstreamSelect",
@@ -250,34 +250,34 @@
     },
     {
       "type": "reservedBumperInstream",
-      "gross_revenue": 0.09
+      "gross_revenue": 0.11
     }
   ],
   "top_earning_videos": [
     {
       "video_id": "YKIxAs_NAbo",
-      "revenue": 144.16,
-      "views": 23770
+      "revenue": 147.11,
+      "views": 24392
     },
     {
       "video_id": "810NZu3qTNA",
-      "revenue": 13.28,
-      "views": 2257
+      "revenue": 13.29,
+      "views": 2263
     },
     {
       "video_id": "zPF5xul_Tyc",
-      "revenue": 12.28,
-      "views": 2604
-    },
-    {
-      "video_id": "ZDMf0apdTXw",
-      "revenue": 11.65,
-      "views": 3558
+      "revenue": 12.3,
+      "views": 2606
     },
     {
       "video_id": "-YIabHNhRkg",
-      "revenue": 9.95,
-      "views": 3905
+      "revenue": 8.09,
+      "views": 3161
+    },
+    {
+      "video_id": "JV4nTSKaWgY",
+      "revenue": 7.78,
+      "views": 1214
     }
   ]
 }
