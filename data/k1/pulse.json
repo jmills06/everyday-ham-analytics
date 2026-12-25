@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-24T12:42:44Z",
- "generated_at": "2026-12-24T12:42:44Z",
- "base_2x": 0.207,
- "base_n": 1327,
+ "fetched_at": "2026-12-25T12:42:51Z",
+ "generated_at": "2026-12-25T12:42:51Z",
+ "base_2x": 0.208,
+ "base_n": 1328,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
@@ -16,7 +16,7 @@
    "topic": "Field Day and Contests",
    "competitor_share": 0.021,
    "competitor_2x": 0.05,
-   "competitor_n": 65,
+   "competitor_n": 64,
    "own_share": 0.097,
    "own_ratio": 0.39
   },
@@ -24,7 +24,7 @@
    "topic": "DX and DXpeditions",
    "competitor_share": 0.036,
    "competitor_2x": 0.2,
-   "competitor_n": 56,
+   "competitor_n": 55,
    "own_share": 0.0,
    "own_ratio": null
   },
@@ -46,7 +46,7 @@
   },
   {
    "topic": "Digital Modes",
-   "competitor_share": 0.043,
+   "competitor_share": 0.042,
    "competitor_2x": 0.21,
    "competitor_n": 61,
    "own_share": 0.042,
@@ -63,8 +63,8 @@
   {
    "topic": "CW/Morse",
    "competitor_share": 0.015,
-   "competitor_2x": 0.13,
-   "competitor_n": 23,
+   "competitor_2x": 0.12,
+   "competitor_n": 24,
    "own_share": 0.042,
    "own_ratio": null
   },
@@ -78,7 +78,7 @@
   },
   {
    "topic": "HF Radios",
-   "competitor_share": 0.097,
+   "competitor_share": 0.098,
    "competitor_2x": 0.29,
    "competitor_n": 146,
    "own_share": 0.125,
@@ -136,7 +136,7 @@
    "topic": "Station Setup and Coax",
    "competitor_share": 0.057,
    "competitor_2x": 0.2,
-   "competitor_n": 64,
+   "competitor_n": 65,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -166,9 +166,9 @@
   },
   {
    "topic": "Homebrew and Kits",
-   "competitor_share": 0.102,
+   "competitor_share": 0.101,
    "competitor_2x": 0.2,
-   "competitor_n": 123,
+   "competitor_n": 122,
    "own_share": 0.069,
    "own_ratio": 0.49
   },
@@ -224,35 +224,31 @@
  "competitor_rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.59
+   "lift": 1.5
   },
   {
    "topic": "Budget Radios",
-   "lift": 2.1
-  },
-  {
-   "topic": "Portable Power and Batteries",
-   "lift": 1.23
+   "lift": 2.03
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 1.7
-  },
-  {
-   "topic": "Nets and Repeaters",
-   "lift": 2.15
+   "lift": 1.74
   },
   {
    "topic": "Station Setup and Coax",
-   "lift": 1.28
+   "lift": 1.37
+  },
+  {
+   "topic": "Nets and Repeaters",
+   "lift": 2.1
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "lift": 1.79
+   "lift": 1.75
   },
   {
    "topic": "APRS",
-   "lift": 4.36
+   "lift": 4.27
   }
  ]
 }
