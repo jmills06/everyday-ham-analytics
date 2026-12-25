@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T05:00:45Z",
+  "fetched_at": "2026-12-25T17:00:43Z",
   "window_days": 30,
   "view_methodology_change": "2026-08-24",
   "totals": {
@@ -475,7 +475,7 @@
   "search_terms": [
     {
       "term": "ham radio",
-      "views": 594
+      "views": 595
     },
     {
       "term": "icom 7110",
@@ -523,7 +523,7 @@
     {
       "video_id": "Cv24BMLF_K0",
       "title": "Yaesu FT-891 Custom Firmware | Step-by-Step Install & First Boot",
-      "views": 79
+      "views": 80
     },
     {
       "video_id": "JV4nTSKaWgY",
@@ -569,7 +569,7 @@
   "search_terms_365": [
     {
       "term": "ham radio",
-      "views": 2230
+      "views": 2231
     },
     {
       "term": "icom 7110",
