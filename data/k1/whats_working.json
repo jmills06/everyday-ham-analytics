@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-25T12:42:51Z",
- "generated_at": "2026-12-25T12:42:51Z",
+ "fetched_at": "2026-12-26T12:43:46Z",
+ "generated_at": "2026-12-26T12:43:46Z",
  "basis": "First-week views vs the median of the previous 10 uploads of the same format",
  "formats": {
   "video": {
@@ -170,9 +170,9 @@
    "topics": [
     {
      "topic": "Logging and Software",
-     "n": 5,
-     "median_ratio": 1.43,
-     "share_above": 0.6
+     "n": 6,
+     "median_ratio": 1.46,
+     "share_above": 0.67
     },
     {
      "topic": "Ham Radio News and FCC",
@@ -184,12 +184,12 @@
    "titles": [
     {
      "feature": "brand=yes",
-     "n": 8,
-     "median_ratio": 1.46
+     "n": 9,
+     "median_ratio": 1.5
     },
     {
      "feature": "number_or_price=yes",
-     "n": 16,
+     "n": 17,
      "median_ratio": 1.43
     },
     {
@@ -203,19 +203,19 @@
      "median_ratio": 1.1
     },
     {
-     "feature": "question=no",
-     "n": 16,
+     "feature": "hamvention=no",
+     "n": 22,
      "median_ratio": 0.78
     },
     {
-     "feature": "hamvention=no",
-     "n": 21,
-     "median_ratio": 0.77
+     "feature": "all_caps_word=no",
+     "n": 20,
+     "median_ratio": 0.78
     },
     {
-     "feature": "all_caps_word=no",
-     "n": 19,
-     "median_ratio": 0.77
+     "feature": "question=no",
+     "n": 17,
+     "median_ratio": 0.78
     },
     {
      "feature": "brand=no",
@@ -229,6 +229,12 @@
     }
    ],
    "best_recent": [
+    {
+     "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
+     "published": "2026-12-17",
+     "first_week": 13171,
+     "ratio": 55.22
+    },
     {
      "title": "Learning CW in 2026: Two Paths to Morse Code Success",
      "published": "2026-01-08",
@@ -252,21 +258,9 @@
      "published": "2026-03-26",
      "first_week": 349,
      "ratio": 1.5
-    },
-    {
-     "title": "World Radio League Founders: 100,000 Users, JTTY and Morse Mastery",
-     "published": "2026-10-08",
-     "first_week": 340,
-     "ratio": 1.43
     }
    ],
    "weakest_recent": [
-    {
-     "title": "From Parks to Peaks: How SOTA Differs from POTA",
-     "published": "2025-09-04",
-     "first_week": 179,
-     "ratio": 0.13
-    },
     {
      "title": "How to Learn CW in 2026: Two Paths to Morse Code Success",
      "published": "2026-01-08",
@@ -278,9 +272,15 @@
      "published": "2025-11-06",
      "first_week": 205,
      "ratio": 0.22
+    },
+    {
+     "title": "How Frustration Built the Best Portable Logger: Sebastián KI2D & Ham2K PoLo",
+     "published": "2025-10-09",
+     "first_week": 236,
+     "ratio": 0.26
     }
    ],
-   "uploads": 24
+   "uploads": 25
   },
   "short": {
    "topics": [

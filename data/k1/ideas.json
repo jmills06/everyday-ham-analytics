@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T12:42:51Z",
+ "fetched_at": "2026-12-26T12:43:46Z",
  "brief_date": "2026-12-21",
  "ideas": [
   {
@@ -92,13 +92,18 @@
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.77,
-   "recent_posts": 107
+   "lift": 1.8,
+   "recent_posts": 108
   },
   {
    "topic": "New Radio Announcements",
-   "lift": 1.56,
+   "lift": 1.4,
    "recent_posts": 14
+  },
+  {
+   "topic": "Interviews",
+   "lift": 1.38,
+   "recent_posts": 18
   },
   {
    "topic": "Budget Radios",
@@ -108,12 +113,7 @@
   {
    "topic": "CW/Morse",
    "lift": 1.24,
-   "recent_posts": 51
-  },
-  {
-   "topic": "DX and DXpeditions",
-   "lift": 1.23,
-   "recent_posts": 116
+   "recent_posts": 50
   }
  ],
  "team": [
