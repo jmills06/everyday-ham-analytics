@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-26T12:43:46Z",
- "generated_at": "2026-12-26T12:43:46Z",
+ "fetched_at": "2026-12-27T12:44:01Z",
+ "generated_at": "2026-12-27T12:44:01Z",
  "basis": "First-week views vs the median of the previous 10 uploads of the same format",
  "formats": {
   "video": {
@@ -232,8 +232,8 @@
     {
      "title": "Yaesu FT-891 Hacked: Custom Firmware for the 10 Year Old Rig Yaesu Left Behind",
      "published": "2026-12-17",
-     "first_week": 13171,
-     "ratio": 55.22
+     "first_week": 13172,
+     "ratio": 55.23
     },
     {
      "title": "Learning CW in 2026: Two Paths to Morse Code Success",

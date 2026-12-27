@@ -1,8 +1,8 @@
 {
- "fetched_at": "2026-12-26T12:43:46Z",
- "generated_at": "2026-12-26T12:43:46Z",
+ "fetched_at": "2026-12-27T12:44:01Z",
+ "generated_at": "2026-12-27T12:44:01Z",
  "base_2x": 0.208,
- "base_n": 1329,
+ "base_n": 1327,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
@@ -118,7 +118,7 @@
   },
   {
    "topic": "Antennas",
-   "competitor_share": 0.163,
+   "competitor_share": 0.164,
    "competitor_2x": 0.19,
    "competitor_n": 217,
    "own_share": 0.139,
@@ -127,15 +127,15 @@
   {
    "topic": "Portable Power and Batteries",
    "competitor_share": 0.043,
-   "competitor_2x": 0.21,
-   "competitor_n": 70,
+   "competitor_2x": 0.22,
+   "competitor_n": 69,
    "own_share": 0.0,
    "own_ratio": null
   },
   {
    "topic": "Station Setup and Coax",
-   "competitor_share": 0.057,
-   "competitor_2x": 0.2,
+   "competitor_share": 0.056,
+   "competitor_2x": 0.22,
    "competitor_n": 65,
    "own_share": 0.014,
    "own_ratio": null
@@ -150,17 +150,17 @@
   },
   {
    "topic": "Meshtastic and Mesh Networks",
-   "competitor_share": 0.058,
-   "competitor_2x": 0.4,
-   "competitor_n": 73,
+   "competitor_share": 0.057,
+   "competitor_2x": 0.39,
+   "competitor_n": 72,
    "own_share": 0.014,
    "own_ratio": null
   },
   {
    "topic": "Logging and Software",
-   "competitor_share": 0.061,
-   "competitor_2x": 0.31,
-   "competitor_n": 75,
+   "competitor_share": 0.062,
+   "competitor_2x": 0.3,
+   "competitor_n": 76,
    "own_share": 0.153,
    "own_ratio": 1.03
   },
@@ -175,8 +175,8 @@
   {
    "topic": "Getting Licensed and New Hams",
    "competitor_share": 0.029,
-   "competitor_2x": 0.32,
-   "competitor_n": 31,
+   "competitor_2x": 0.33,
+   "competitor_n": 30,
    "own_share": 0.014,
    "own_ratio": null
   },
@@ -190,7 +190,7 @@
   },
   {
    "topic": "Hamfests and Hamvention",
-   "competitor_share": 0.074,
+   "competitor_share": 0.075,
    "competitor_2x": 0.16,
    "competitor_n": 91,
    "own_share": 0.208,
@@ -224,39 +224,39 @@
  "competitor_rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.78
+   "lift": 1.71
   },
   {
    "topic": "Budget Radios",
-   "lift": 1.93
+   "lift": 1.82
   },
   {
    "topic": "Logging and Software",
-   "lift": 1.23
+   "lift": 1.47
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 1.88
+   "lift": 1.7
   },
   {
    "topic": "Digital Modes",
-   "lift": 1.39
+   "lift": 1.67
   },
   {
    "topic": "Nets and Repeaters",
-   "lift": 2.1
+   "lift": 2.53
   },
   {
    "topic": "Station Setup and Coax",
-   "lift": 1.5
+   "lift": 1.52
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "lift": 1.62
+   "lift": 1.65
   },
   {
    "topic": "APRS",
-   "lift": 5.33
+   "lift": 6.0
   }
  ]
 }
