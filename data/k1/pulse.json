@@ -1,15 +1,15 @@
 {
- "fetched_at": "2026-12-28T10:31:59Z",
- "generated_at": "2026-12-28T10:30:51Z",
+ "fetched_at": "2026-12-28T12:43:02Z",
+ "generated_at": "2026-12-28T12:43:02Z",
  "base_2x": 0.207,
- "base_n": 1323,
+ "base_n": 1324,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
    "competitor_share": 0.078,
    "competitor_2x": 0.09,
    "competitor_n": 102,
-   "own_share": 0.083,
+   "own_share": 0.082,
    "own_ratio": 0.38
   },
   {
@@ -17,7 +17,7 @@
    "competitor_share": 0.021,
    "competitor_2x": 0.05,
    "competitor_n": 64,
-   "own_share": 0.097,
+   "own_share": 0.096,
    "own_ratio": 0.39
   },
   {
@@ -33,7 +33,7 @@
    "competitor_share": 0.035,
    "competitor_2x": 0.39,
    "competitor_n": 44,
-   "own_share": 0.028,
+   "own_share": 0.027,
    "own_ratio": null
   },
   {
@@ -49,7 +49,7 @@
    "competitor_share": 0.043,
    "competitor_2x": 0.21,
    "competitor_n": 61,
-   "own_share": 0.042,
+   "own_share": 0.041,
    "own_ratio": null
   },
   {
@@ -57,7 +57,7 @@
    "competitor_share": 0.01,
    "competitor_2x": 0.14,
    "competitor_n": 35,
-   "own_share": 0.028,
+   "own_share": 0.027,
    "own_ratio": null
   },
   {
@@ -65,7 +65,7 @@
    "competitor_share": 0.015,
    "competitor_2x": 0.12,
    "competitor_n": 24,
-   "own_share": 0.042,
+   "own_share": 0.041,
    "own_ratio": null
   },
   {
@@ -73,7 +73,7 @@
    "competitor_share": 0.017,
    "competitor_2x": 0.19,
    "competitor_n": 16,
-   "own_share": 0.042,
+   "own_share": 0.041,
    "own_ratio": null
   },
   {
@@ -81,7 +81,7 @@
    "competitor_share": 0.097,
    "competitor_2x": 0.29,
    "competitor_n": 145,
-   "own_share": 0.125,
+   "own_share": 0.123,
    "own_ratio": 3.08
   },
   {
@@ -89,7 +89,7 @@
    "competitor_share": 0.099,
    "competitor_2x": 0.25,
    "competitor_n": 130,
-   "own_share": 0.167,
+   "own_share": 0.164,
    "own_ratio": 1.85
   },
   {
@@ -97,7 +97,7 @@
    "competitor_share": 0.039,
    "competitor_2x": 0.54,
    "competitor_n": 52,
-   "own_share": 0.194,
+   "own_share": 0.192,
    "own_ratio": 3.42
   },
   {
@@ -105,7 +105,7 @@
    "competitor_share": 0.075,
    "competitor_2x": 0.24,
    "competitor_n": 95,
-   "own_share": 0.028,
+   "own_share": 0.027,
    "own_ratio": null
   },
   {
@@ -113,20 +113,20 @@
    "competitor_share": 0.017,
    "competitor_2x": 0.09,
    "competitor_n": 22,
-   "own_share": 0.056,
+   "own_share": 0.055,
    "own_ratio": null
   },
   {
    "topic": "Antennas",
-   "competitor_share": 0.164,
+   "competitor_share": 0.163,
    "competitor_2x": 0.19,
-   "competitor_n": 216,
-   "own_share": 0.139,
+   "competitor_n": 217,
+   "own_share": 0.137,
    "own_ratio": 0.82
   },
   {
    "topic": "Portable Power and Batteries",
-   "competitor_share": 0.044,
+   "competitor_share": 0.043,
    "competitor_2x": 0.22,
    "competitor_n": 69,
    "own_share": 0.0,
@@ -161,7 +161,7 @@
    "competitor_share": 0.061,
    "competitor_2x": 0.29,
    "competitor_n": 75,
-   "own_share": 0.153,
+   "own_share": 0.151,
    "own_ratio": 1.03
   },
   {
@@ -169,7 +169,7 @@
    "competitor_share": 0.102,
    "competitor_2x": 0.2,
    "competitor_n": 122,
-   "own_share": 0.069,
+   "own_share": 0.068,
    "own_ratio": 0.49
   },
   {
@@ -193,7 +193,7 @@
    "competitor_share": 0.075,
    "competitor_2x": 0.16,
    "competitor_n": 91,
-   "own_share": 0.208,
+   "own_share": 0.205,
    "own_ratio": 1.51
   },
   {
@@ -201,7 +201,7 @@
    "competitor_share": 0.002,
    "competitor_2x": null,
    "competitor_n": 1,
-   "own_share": 0.042,
+   "own_share": 0.041,
    "own_ratio": null
   },
   {
@@ -209,7 +209,7 @@
    "competitor_share": 0.038,
    "competitor_2x": 0.41,
    "competitor_n": 49,
-   "own_share": 0.069,
+   "own_share": 0.068,
    "own_ratio": null
   },
   {
@@ -217,46 +217,46 @@
    "competitor_share": 0.044,
    "competitor_2x": 0.22,
    "competitor_n": 60,
-   "own_share": 0.042,
+   "own_share": 0.041,
    "own_ratio": null
   }
  ],
  "competitor_rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.82
+   "lift": 1.79
   },
   {
    "topic": "Budget Radios",
-   "lift": 1.49
+   "lift": 1.46
   },
   {
    "topic": "Emergency Comms and ARES",
-   "lift": 1.59
+   "lift": 1.57
   },
   {
    "topic": "Logging and Software",
-   "lift": 1.65
+   "lift": 1.63
   },
   {
    "topic": "Digital Modes",
-   "lift": 1.97
+   "lift": 1.95
   },
   {
    "topic": "Nets and Repeaters",
-   "lift": 2.65
+   "lift": 2.59
   },
   {
    "topic": "Station Setup and Coax",
-   "lift": 1.59
+   "lift": 1.57
   },
   {
    "topic": "Getting Licensed and New Hams",
-   "lift": 1.73
+   "lift": 1.69
   },
   {
    "topic": "APRS",
-   "lift": 6.22
+   "lift": 6.11
   }
  ]
 }
