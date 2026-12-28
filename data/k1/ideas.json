@@ -1,119 +1,99 @@
 {
- "fetched_at": "2026-12-27T12:44:01Z",
- "brief_date": "2026-12-21",
+ "fetched_at": "2026-12-28T10:31:59Z",
+ "brief_date": "2026-12-28",
  "ideas": [
   {
    "rank": 1,
-   "title": "Custom Firmware for the Yaesu FTX-1 and Icom IC-705: FT8 With No Laptop, SWR Sweeps and Transverter Support",
+   "title": "Keep the FT-891 or Move to the Icom IC-7110? Custom Firmware vs a New Rig",
    "format": "youtube",
    "topics": [
     "HF Radios",
-    "Digital Modes",
-    "Logging and Software"
+    "New Radio Announcements"
    ],
-   "why_now": "Hams are passing around custom firmware for two popular rigs that adds on-radio FT8, SWR sweeps and transverter support, and our own FT-891 firmware video showed this audience wants these stories.",
-   "angle": "Fits the OPEN 2026-12-31 YouTube slot. New angle versus our FT-891 hack and the already-pitched firmware safety piece (G7250 and DM-32UV): different radios, a hands-on look at what each added feature actually does on the bench and on the air, and the honest risks of flashing a current-production radio. Plain title with two brand names, no question mark."
+   "why_now": "The IC-7110 is reaching hams' hands over the holidays, and FT-891 owners are asking whether to switch. A competitor's 'sold my FT-891' video broke out this month.",
+   "angle": "Builds on our two strongest stories: the FT-891 custom firmware episode and our IC-7110 filing and price coverage. This is the head-to-head an FT-891 owner actually faces. Compare what custom firmware already adds to the 891 against what the IC-7110 brings, plus price, size, portable use and digital modes. End with a clear verdict for each kind of operator. Slot: YouTube 2027-01-14, or 2026-12-31 if it can be turned around in time."
+  },
+  {
+   "rank": 2,
+   "title": "Icom ID-5200 vs Kenwood TM-D750A: Which Mobile We Would Buy After Months on the Air",
+   "format": "youtube",
+   "topics": [
+    "VHF/UHF and Handhelds",
+    "New Radio Announcements"
+   ],
+   "why_now": "Both new mobiles are now shipping, and side-by-side comparisons are what buyers are searching for. A competitor just ran the same matchup.",
+   "angle": "We have lived with the ID-5200 since the unboxing and the Ep. 23 one-month check-in, and we had hands on both radios at Hamvention 2026. This comparison comes from long-term ownership, not a menu tour. Cover APRS, D-STAR, display and controls, programming, and which owner each radio suits. Slot: YouTube 2027-01-28."
   },
   {
    "rank": 3,
-   "title": "JTTY in WSJT-X 3.2: Setup and First Contacts on the Yaesu FTX-1",
-   "format": "youtube",
+   "title": "Will RADE Be the Next SSB? Now There Are Two Neural Voice Modes for HF",
+   "format": "podcast",
    "topics": [
     "Digital Modes",
-    "Logging and Software",
-    "HF Radios"
+    "Ham Radio News and FCC"
    ],
-   "why_now": "WSJT-X 3.2 added JTTY, a RTTY-like mode, and it came up in our World Radio League episode. A real setup and on-air test is the natural follow-up.",
-   "angle": "Fits the OPEN 2027-01-14 YouTube slot. James's host idea, ranked because Digital Modes and Logging and Software both beat the base rate. New angle versus the already-pitched 60-second JTTY and SSTV Short: a full walkthrough (install, audio levels, first exchanges) on a radio our viewers own, then cut a Short from the decode moment."
+   "why_now": "A second open-source neural digital voice mode for HF SSB radios was just released. RADE is no longer the only machine-learning voice option.",
+   "angle": "James's hot host idea, with a new angle beyond the earlier RADE vs SSB pitch. Explain RADE in plain terms, then look at the newly released alternative and what each asks of an everyday station (radio, computer, setup). Include an on-air RADE vs SSB audio comparison if we can record it. Slot: record 2027-01-05, release podcast 2027-01-07."
   },
   {
    "rank": 4,
-   "title": "GMRS or a Technician License: What Each One Lets You Do With a Handheld",
-   "format": "youtube",
-   "topics": [
-    "Getting Licensed and New Hams",
-    "VHF/UHF and Handhelds"
-   ],
-   "why_now": "GMRS is having a moment with a competitor's breakout video and a run of off-road and off-grid GMRS episodes, and an FCC citation this week shows what goes wrong when a handheld is used outside the rules.",
-   "angle": "Fits the OPEN 2027-01-21 YouTube slot. Friendly, non-elitist side-by-side: what GMRS gets your family, what a Technician license adds (repeaters, digital modes, APRS, HF privileges), how the two can coexist, and why programming a handheld onto emergency services frequencies gets people cited. Ends with a clear path to getting licensed."
-  },
-  {
-   "rank": 5,
-   "title": "RTL-SDR on an Android Phone: Hunting Weather Balloons With SondeHunter",
-   "format": "youtube",
-   "topics": [
-    "SDR and Scanning",
-    "Portable Power and Batteries"
-   ],
-   "why_now": "A new Android app turns a cheap RTL-SDR and a phone into a radiosonde tracker, and SDR is drawing big attention this week with a new RTL-SDR alternative on the front page of a major tech forum.",
-   "angle": "Fits the OPEN 2027-01-28 YouTube slot. A winter outdoor adventure for Michigan: plug an RTL-SDR into a phone, track a weather balloon on the map, and try to find where it lands. Low-cost entry point for new and curious hams, with a quick look at multi-VFO scanning on the same tablet."
-  },
-  {
-   "rank": 6,
-   "title": "20 Years Without a Morse Code Test: What Changed and Why New Hams Pick CW Anyway",
-   "format": "podcast",
-   "topics": [
-    "CW/Morse",
-    "Getting Licensed and New Hams",
-    "Ham Radio News and FCC"
-   ],
-   "why_now": "The end of US Morse code testing took effect February 23, 2007, so the 20th anniversary lands weeks after this episode, while new rookie CW operators are showing up on the air.",
-   "angle": "Record 2027-02-02 for the OPEN 2027-02-04 podcast slot. Exception noted: CW has a modest competitor breakout rate, but our own CW episode was one of our best and the anniversary is a firm hook. Hosts share where they stood, listener stories (dusting off a dad's key, slow CQs picked up by the Reverse Beacon Network), and practical tips from the Rookie Roundup. New angle versus our 'Learning CW in 2026': history and community, not study methods."
-  },
-  {
-   "rank": 7,
-   "title": "NanoVNA-H4 Dipstick Firmware: Checking Our Field Antennas Beyond a Low SWR",
-   "format": "youtube",
-   "topics": [
-    "Antennas",
-    "Logging and Software"
-   ],
-   "why_now": "New Dipstick firmware for the NanoVNA-H and H4 simplifies antenna tuning, and a competitor's video arguing that a perfect SWR is not a good antenna just broke out.",
-   "angle": "Fits the OPEN 2027-02-11 YouTube slot. Flash Dipstick, then test the antennas we already own (Radioddity HF-010, the homebrew Fusion 360 antenna) and explain in plain language what the screen tells you that an SWR number does not. Antennas is a middling topic for us, so the title leans on the brand name, which our data says lifts results."
-  },
-  {
-   "rank": 8,
-   "title": "Retevis Filed Two New Radios With the FCC: What We Can and Cannot Tell #shorts",
+   "title": "QRP Labs QMX+2 Kit Announced: What Changed From the QMX+ #shorts",
    "format": "short",
    "topics": [
     "New Radio Announcements",
-    "Budget Radios",
+    "Homebrew and Kits"
+   ],
+   "why_now": "QRP Labs announced the QMX+2 as a replacement for the QMX+ just before Christmas. A new stable firmware release followed, and the kit forums are busy.",
+   "angle": "This is an exception to our weak kit numbers. We treat it as a new-radio announcement rather than a build video: what QMX+2 replaces, the new 4+4 configuration choice, and what current QMX+ owners get from the stable firmware. Shorts are unslotted, so this can post the week of 2026-12-31 to catch the news."
+  },
+  {
+   "rank": 5,
+   "title": "New General Exam Pool on July 1, 2027: Upgrade Now or Wait?",
+   "format": "podcast",
+   "topics": [
+    "Getting Licensed and New Hams",
     "Ham Radio News and FCC"
    ],
-   "why_now": "Two fresh Retevis filings (a transmitter on December 14 and a two way radio on November 23) are the kind of early signal our audience loves, with the honest caveat that a filing is not a product yet.",
-   "angle": "Short to post the week of the 2026-12-31 YouTube slot as a companion piece. Show the filing pages, point out what the documents reveal, and say plainly what is unknown. Different maker from the already-pitched Icom filing pieces."
+   "why_now": "ARRL announced a revised General-class question pool that takes effect July 1, 2027, so Technicians planning an upgrade have a real deadline decision to make.",
+   "angle": "A practical upgrade episode for Technicians: what the pool change means, whether to test before or after July 1, study approaches that work, and what General privileges actually open up on HF from Michigan. Slot: record 2027-02-02, release podcast 2027-02-04. Clip a Short with the key date."
+  },
+  {
+   "rank": 6,
+   "title": "Open Firmware for the Baofeng UV-5R Mini, Flashed From a Web Browser #shorts",
+   "format": "short",
+   "topics": [
+    "Budget Radios",
+    "VHF/UHF and Handhelds"
+   ],
+   "why_now": "Open-source firmware for the UV-5R Mini that flashes straight from a browser is circulating. Owner mods that add features the maker left out are a hot conversation right now.",
+   "angle": "Brings our custom-firmware winning streak down to a budget handheld. Show the browser flash in under a minute, one feature it adds, and one caution, pointing back to our firmware-safety advice. This angle is new: the earlier pitches covered the DM-32UV, FTX-1 and IC-705, not the UV-5R Mini. Unslotted Short for early January."
   }
  ],
  "rising": [
   {
    "topic": "QSL Cards",
-   "lift": 1.88,
-   "recent_posts": 15
+   "lift": 2.43,
+   "recent_posts": 16
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.84,
+   "lift": 1.89,
    "recent_posts": 110
   },
   {
    "topic": "New Radio Announcements",
-   "lift": 1.4,
+   "lift": 1.67,
    "recent_posts": 14
   },
   {
    "topic": "Interviews",
-   "lift": 1.38,
-   "recent_posts": 18
-  },
-  {
-   "topic": "Budget Radios",
-   "lift": 1.36,
+   "lift": 1.54,
    "recent_posts": 19
   },
   {
-   "topic": "CW/Morse",
-   "lift": 1.2,
-   "recent_posts": 48
+   "topic": "Budget Radios",
+   "lift": 1.43,
+   "recent_posts": 19
   }
  ],
  "team": [
