@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-29T12:43:48Z",
- "generated_at": "2026-12-29T12:43:48Z",
- "base_2x": 0.208,
- "base_n": 1322,
+ "fetched_at": "2026-12-30T12:43:54Z",
+ "generated_at": "2026-12-30T12:43:54Z",
+ "base_2x": 0.209,
+ "base_n": 1318,
  "topics": [
   {
    "topic": "POTA/SOTA and Parks",
-   "competitor_share": 0.078,
-   "competitor_2x": 0.09,
-   "competitor_n": 102,
+   "competitor_share": 0.077,
+   "competitor_2x": 0.08,
+   "competitor_n": 100,
    "own_share": 0.082,
    "own_ratio": 0.38
   },
@@ -30,9 +30,9 @@
   },
   {
    "topic": "Nets and Repeaters",
-   "competitor_share": 0.035,
-   "competitor_2x": 0.39,
-   "competitor_n": 44,
+   "competitor_share": 0.036,
+   "competitor_2x": 0.38,
+   "competitor_n": 45,
    "own_share": 0.027,
    "own_ratio": null
   },
@@ -46,17 +46,17 @@
   },
   {
    "topic": "Digital Modes",
-   "competitor_share": 0.042,
-   "competitor_2x": 0.22,
-   "competitor_n": 60,
+   "competitor_share": 0.043,
+   "competitor_2x": 0.21,
+   "competitor_n": 61,
    "own_share": 0.041,
    "own_ratio": null
   },
   {
    "topic": "APRS",
    "competitor_share": 0.01,
-   "competitor_2x": 0.14,
-   "competitor_n": 35,
+   "competitor_2x": 0.15,
+   "competitor_n": 34,
    "own_share": 0.027,
    "own_ratio": null
   },
@@ -78,9 +78,9 @@
   },
   {
    "topic": "HF Radios",
-   "competitor_share": 0.097,
+   "competitor_share": 0.094,
    "competitor_2x": 0.29,
-   "competitor_n": 145,
+   "competitor_n": 141,
    "own_share": 0.123,
    "own_ratio": 3.08
   },
@@ -94,9 +94,9 @@
   },
   {
    "topic": "New Radio Announcements",
-   "competitor_share": 0.039,
-   "competitor_2x": 0.54,
-   "competitor_n": 52,
+   "competitor_share": 0.037,
+   "competitor_2x": 0.56,
+   "competitor_n": 50,
    "own_share": 0.192,
    "own_ratio": 3.42
   },
@@ -118,23 +118,23 @@
   },
   {
    "topic": "Antennas",
-   "competitor_share": 0.163,
+   "competitor_share": 0.162,
    "competitor_2x": 0.19,
-   "competitor_n": 216,
+   "competitor_n": 214,
    "own_share": 0.137,
    "own_ratio": 0.82
   },
   {
    "topic": "Portable Power and Batteries",
-   "competitor_share": 0.043,
-   "competitor_2x": 0.22,
-   "competitor_n": 69,
+   "competitor_share": 0.044,
+   "competitor_2x": 0.23,
+   "competitor_n": 70,
    "own_share": 0.0,
    "own_ratio": null
   },
   {
    "topic": "Station Setup and Coax",
-   "competitor_share": 0.056,
+   "competitor_share": 0.057,
    "competitor_2x": 0.22,
    "competitor_n": 65,
    "own_share": 0.014,
@@ -150,7 +150,7 @@
   },
   {
    "topic": "Meshtastic and Mesh Networks",
-   "competitor_share": 0.057,
+   "competitor_share": 0.058,
    "competitor_2x": 0.39,
    "competitor_n": 72,
    "own_share": 0.014,
@@ -206,7 +206,7 @@
   },
   {
    "topic": "Ham Radio News and FCC",
-   "competitor_share": 0.037,
+   "competitor_share": 0.04,
    "competitor_2x": 0.42,
    "competitor_n": 48,
    "own_share": 0.068,
@@ -224,35 +224,31 @@
  "competitor_rising": [
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.85
+   "lift": 2.52
   },
   {
    "topic": "Budget Radios",
-   "lift": 1.38
-  },
-  {
-   "topic": "Emergency Comms and ARES",
-   "lift": 1.43
+   "lift": 1.39
   },
   {
    "topic": "Logging and Software",
-   "lift": 1.64
-  },
-  {
-   "topic": "Digital Modes",
-   "lift": 1.92
+   "lift": 1.49
   },
   {
    "topic": "Nets and Repeaters",
-   "lift": 2.81
+   "lift": 3.4
+  },
+  {
+   "topic": "Emergency Comms and ARES",
+   "lift": 1.51
+  },
+  {
+   "topic": "Digital Modes",
+   "lift": 2.12
   },
   {
    "topic": "Station Setup and Coax",
    "lift": 1.62
-  },
-  {
-   "topic": "Getting Licensed and New Hams",
-   "lift": 1.8
   },
   {
    "topic": "APRS",
