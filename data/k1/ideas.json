@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T12:43:54Z",
+ "fetched_at": "2026-12-31T12:44:47Z",
  "brief_date": "2026-12-28",
  "ideas": [
   {
@@ -72,23 +72,23 @@
  "rising": [
   {
    "topic": "QSL Cards",
-   "lift": 2.25,
-   "recent_posts": 18
+   "lift": 2.12,
+   "recent_posts": 17
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.9,
-   "recent_posts": 120
+   "lift": 1.81,
+   "recent_posts": 117
   },
   {
    "topic": "New Radio Announcements",
-   "lift": 1.78,
-   "recent_posts": 16
+   "lift": 1.67,
+   "recent_posts": 15
   },
   {
    "topic": "Interviews",
-   "lift": 1.62,
-   "recent_posts": 21
+   "lift": 1.36,
+   "recent_posts": 20
   }
  ],
  "team": [
