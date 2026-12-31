@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-31T05:00:44Z",
-  "total_downloads": 32880,
+  "fetched_at": "2026-12-31T17:00:43Z",
+  "total_downloads": 32900,
   "episode_count": 31,
   "episodes": [
     {
@@ -9,7 +9,7 @@
       "episode_number": null,
       "published_at": "2026-12-17T09:00:00.000-05:00",
       "duration_sec": 4052,
-      "plays": 957
+      "plays": 964
     },
     {
       "id": 20218470,
@@ -17,7 +17,7 @@
       "episode_number": 24,
       "published_at": "2026-12-03T08:00:00.000-05:00",
       "duration_sec": 4116,
-      "plays": 1209
+      "plays": 1211
     },
     {
       "id": 20063496,
@@ -25,7 +25,7 @@
       "episode_number": 23,
       "published_at": "2026-11-05T09:00:00.000-05:00",
       "duration_sec": 3482,
-      "plays": 1385
+      "plays": 1386
     },
     {
       "id": 19925344,
@@ -49,7 +49,7 @@
       "episode_number": 20,
       "published_at": "2026-08-06T08:00:00.000-04:00",
       "duration_sec": 3740,
-      "plays": 1318
+      "plays": 1320
     },
     {
       "id": 19466291,
@@ -57,7 +57,7 @@
       "episode_number": 19,
       "published_at": "2026-07-09T08:00:00.000-04:00",
       "duration_sec": 3912,
-      "plays": 1502
+      "plays": 1503
     },
     {
       "id": 19328548,
@@ -81,7 +81,7 @@
       "episode_number": 17,
       "published_at": "2026-05-07T10:00:00.000-04:00",
       "duration_sec": 3587,
-      "plays": 1150
+      "plays": 1151
     },
     {
       "id": 18980854,
@@ -105,7 +105,7 @@
       "episode_number": 15,
       "published_at": "2026-03-05T10:00:00.000-05:00",
       "duration_sec": 3694,
-      "plays": 1168
+      "plays": 1170
     },
     {
       "id": 18629581,
@@ -113,7 +113,7 @@
       "episode_number": 14,
       "published_at": "2026-02-05T10:00:00.000-05:00",
       "duration_sec": 3045,
-      "plays": 1421
+      "plays": 1423
     },
     {
       "id": 18470399,
@@ -121,7 +121,7 @@
       "episode_number": 13,
       "published_at": "2026-01-08T10:00:00.000-05:00",
       "duration_sec": 3568,
-      "plays": 1569
+      "plays": 1571
     },
     {
       "id": 18296133,
