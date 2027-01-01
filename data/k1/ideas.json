@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T12:44:47Z",
+ "fetched_at": "2027-01-01T12:43:51Z",
  "brief_date": "2026-12-28",
  "ideas": [
   {
@@ -73,22 +73,22 @@
   {
    "topic": "QSL Cards",
    "lift": 2.12,
-   "recent_posts": 17
+   "recent_posts": 18
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.81,
-   "recent_posts": 117
+   "lift": 1.77,
+   "recent_posts": 118
   },
   {
    "topic": "New Radio Announcements",
-   "lift": 1.67,
+   "lift": 1.56,
    "recent_posts": 15
   },
   {
    "topic": "Interviews",
-   "lift": 1.36,
-   "recent_posts": 20
+   "lift": 1.29,
+   "recent_posts": 19
   }
  ],
  "team": [
@@ -135,13 +135,15 @@
    "time": "19:50",
    "kind": "event",
    "title": "Ham Radio Clubhouse live show"
+  },
+  {
+   "date": "2027-02-12",
+   "time": null,
+   "kind": "event",
+   "title": "Hamcation"
   }
  ],
  "open_slots": [
-  {
-   "date": "2026-12-31",
-   "kind": "youtube"
-  },
   {
    "date": "2027-01-05",
    "kind": "record"
@@ -161,6 +163,10 @@
   {
    "date": "2027-01-28",
    "kind": "youtube"
+  },
+  {
+   "date": "2027-02-02",
+   "kind": "record"
   }
  ]
 }

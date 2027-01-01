@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-31T12:44:47Z",
- "generated_at": "2026-12-31T12:44:47Z",
+ "fetched_at": "2027-01-01T12:43:51Z",
+ "generated_at": "2027-01-01T12:43:51Z",
  "basis": "First-week views vs the median of the previous 10 uploads of the same format",
  "formats": {
   "video": {
@@ -292,9 +292,9 @@
     },
     {
      "topic": "HF Radios",
-     "n": 11,
-     "median_ratio": 1.08,
-     "share_above": 0.64
+     "n": 12,
+     "median_ratio": 1.09,
+     "share_above": 0.67
     },
     {
      "topic": "New Radio Announcements",
@@ -334,23 +334,23 @@
     },
     {
      "feature": "question=no",
-     "n": 54,
+     "n": 55,
+     "median_ratio": 1.08
+    },
+    {
+     "feature": "brand=no",
+     "n": 56,
      "median_ratio": 1.05
     },
     {
      "feature": "hamvention=no",
-     "n": 67,
-     "median_ratio": 1.02
-    },
-    {
-     "feature": "brand=no",
-     "n": 55,
+     "n": 68,
      "median_ratio": 1.02
     },
     {
      "feature": "number_or_price=yes",
-     "n": 50,
-     "median_ratio": 0.89
+     "n": 51,
+     "median_ratio": 1.01
     },
     {
      "feature": "brand=yes",
@@ -358,14 +358,14 @@
      "median_ratio": 0.82
     },
     {
-     "feature": "question=yes",
-     "n": 15,
+     "feature": "all_caps_word=yes",
+     "n": 19,
      "median_ratio": 0.69
     },
     {
-     "feature": "all_caps_word=yes",
-     "n": 18,
-     "median_ratio": 0.62
+     "feature": "question=yes",
+     "n": 15,
+     "median_ratio": 0.69
     }
    ],
    "best_recent": [
@@ -420,7 +420,7 @@
      "ratio": 0.19
     }
    ],
-   "uploads": 69
+   "uploads": 70
   }
  }
 }
