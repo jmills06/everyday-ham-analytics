@@ -201,4 +201,5 @@
 {"date": "2026-12-25", "revenue": 3.75, "cpm": 8.97, "playback_cpm": 27.68, "monetized_plays": 213}
 {"date": "2026-12-26", "revenue": 4.09, "cpm": 13.07, "playback_cpm": 33.89, "monetized_plays": 199}
 {"date": "2026-12-27", "revenue": 3.03, "cpm": 9.98, "playback_cpm": 22.75, "monetized_plays": 221}
-{"date": "2026-12-28", "revenue": 2.58, "cpm": 7.43, "playback_cpm": 18.73, "monetized_plays": 227}
+{"date": "2026-12-28", "revenue": 2.58, "cpm": 7.43, "playback_cpm": 18.65, "monetized_plays": 228}
+{"date": "2026-12-29", "revenue": 2.32, "cpm": 8.64, "playback_cpm": 20.74, "monetized_plays": 172}
