@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T12:43:51Z",
+ "fetched_at": "2027-01-02T12:42:52Z",
  "brief_date": "2026-12-28",
  "ideas": [
   {
@@ -77,18 +77,23 @@
   },
   {
    "topic": "Ham Radio News and FCC",
-   "lift": 1.77,
-   "recent_posts": 118
-  },
-  {
-   "topic": "New Radio Announcements",
-   "lift": 1.56,
-   "recent_posts": 15
+   "lift": 1.81,
+   "recent_posts": 122
   },
   {
    "topic": "Interviews",
-   "lift": 1.29,
-   "recent_posts": 19
+   "lift": 1.36,
+   "recent_posts": 20
+  },
+  {
+   "topic": "New Radio Announcements",
+   "lift": 1.3,
+   "recent_posts": 14
+  },
+  {
+   "topic": "Homebrew and Kits",
+   "lift": 1.2,
+   "recent_posts": 121
   }
  ],
  "team": [
